@@ -1,5 +1,6 @@
 # Open Grid Emissions (Singularity Energy), v0.8.0, MISO balancing area, July 2024, hourly consumed CO2e rate.
-# Licence: CC BY 4.0 (Open Grid Emissions dataset). Subset of columns and rows; values unchanged.
+# Licence: CC BY 4.0 (Open Grid Emissions Dataset 2005-2025 early release, v0.8.0, Zenodo; checked 2026-12-08).
+# Subset of columns and rows; values unchanged. Attribution: Singularity Energy, Open Grid Emissions.
 datetime_utc,datetime_local,consumed_co2e_rate_lb_per_mwh_for_electricity,consumed_co2e_rate_lb_per_mwh_for_electricity_adjusted
 2024-07-01 05:00:00+00:00,2024-07-01 00:00:00-05:00,924.73,905.97
 2024-07-01 06:00:00+00:00,2024-07-01 01:00:00-05:00,979.62,959.31

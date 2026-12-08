@@ -39,9 +39,11 @@ Ingot only: extrusion or rolling to bar or plate adds to both.
 
 - eGRID2023 rev2 (default): EPA eGRID2023 Summary Tables rev2, Table 1, subregion output
   emission rates, lb/MWh: CO2, CO2e and non-baseload CO2e for 27 subregions and the US.
+  All 84 values rechecked against a fresh read of the table on 2026-12-08.
 - eGRID2023 rev1: the original January 2025 release of the same table, kept to reproduce older results.
 - Hourly: Open Grid Emissions v0.8.0 (Singularity Energy), MISO balancing area, July 2024,
-  consumed CO2e rate for electricity (plain and adjusted). 744 hours. CC BY 4.0.
+  consumed CO2e rate for electricity (plain and adjusted). 744 hours. The v0.8.0 dataset
+  (2005-2025 early release) is published on Zenodo under CC BY 4.0, checked 2026-12-08.
 
 ## Mills
 
