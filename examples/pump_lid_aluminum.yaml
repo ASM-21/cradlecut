@@ -1,0 +1,17 @@
+# Al6061 pump lid from the author's thesis case study: metered on the machine, hourly MISO
+# grid over a weekday day shift in July 2024. Stock 0.518 kg -> finished 0.070 kg.
+part: PUMP-LID
+material:
+  material: aluminum
+  route: primary
+  input_mass_kg: 0.518
+  finished_mass_kg: 0.070
+grid:
+  source: hourly
+  path: builtin:oge_miso_2024-07.csv
+  schedule: {hours: [7, 15], weekdays_only: true}
+process:
+  - name: lid-programs
+    model: metered
+    wh: 328.7
+    kwh_range_pct: 15

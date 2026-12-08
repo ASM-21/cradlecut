@@ -1,0 +1,32 @@
+# claimledger project. `claimledger check` recomputes every figure the docs quote.
+[project]
+name = "cradlecut"
+slug = "cradlecut"
+kind = "monorepo"
+venue = "software"
+question = "How much of a machined part's cradle-to-gate footprint is the machining, and which choices move it?"
+
+[identity]
+author = "Andrew Morrissey"
+github = "ASM-21"
+orcid = "0009-0004-8758-2687"
+email = "77601626+ASM-21@users.noreply.github.com"
+licence = "Apache-2.0"
+
+[docs]
+citable = ["README.md", "FINDINGS.md", "docs/DATA-SOURCES.md", "docs/METHOD.md"]
+modeled = []
+scanned = ["docs/DATA-GAPS.md", "docs/PLUGINS.md", "CITATION.cff"]
+
+[literature]
+min_citable_level = "index"
+min_searches_per_gap = 3
+min_sources_per_gap = 2
+require_adversarial = false
+
+[style]
+no_em_dash = true
+
+[independence]
+required = true
+disclaimer = "Nothing from any employer is connected to it or used in it."

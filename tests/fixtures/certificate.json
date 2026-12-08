@@ -1,0 +1,29 @@
+{
+  "id": "c-test",
+  "file": "synthetic_mtr.pdf",
+  "pages": 1,
+  "origin": "synthetic",
+  "provider": "test",
+  "fields": {
+    "heat_number": {
+      "name": "heat_number",
+      "value": "H12345"
+    },
+    "grade": {
+      "name": "grade",
+      "value": "1018"
+    },
+    "mill_name": {
+      "name": "mill_name",
+      "value": "Nucor Steel"
+    },
+    "mill_location": {
+      "name": "mill_location",
+      "value": "Marion, OH"
+    },
+    "melt_country": {
+      "name": "melt_country",
+      "value": "US"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+# A steel bracket machined from EAF merchant bar, shop in the SERC Midwest eGRID subregion.
+part: BRK-100
+quantity: 250
+material:
+  material: steel
+  factor: steel/epd/nucor-frostproof-bar
+  input_mass_kg: 2.4
+  finished_mass_kg: 1.1
+grid:
+  source: egrid
+  region: SRMW
+process:
+  - name: mill
+    model: power_time
+    machine: vmc-3axis-metered-example
+    cycle_time_min: 18
+  - name: drill-tap
+    model: power_time
+    power_kw: 0.9
+    cycle_time_min: 4

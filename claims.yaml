@@ -1,0 +1,756 @@
+claims:
+- id: C001
+  label: Break-even minutes per kg, 10%, EAF bar (Nucor Frostproof EPD), NYUP
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.0.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 36.15997739571543
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C002
+  label: Break-even minutes per kg, 10%, EAF bar (Nucor Frostproof EPD), RFCE
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.2.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 14.652273884645707
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C003
+  label: Break-even minutes per kg, 10%, EAF bar (Nucor Frostproof EPD), US
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.3.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 11.388821522479839
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C004
+  label: Break-even minutes per kg, 10%, EAF bar (Nucor Frostproof EPD), SRMW
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.5.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 7.0315893894599615
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C005
+  label: Break-even minutes per kg, 10%, scrap EAF route average (worldsteel, crude), NYUP
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.8.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 37.8666429955132
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C006
+  label: Break-even minutes per kg, 10%, scrap EAF route average (worldsteel, crude), RFCE
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.10.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 15.343826634363495
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C007
+  label: Break-even minutes per kg, 10%, scrap EAF route average (worldsteel, crude), US
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.11.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 11.926347022065906
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C008
+  label: Break-even minutes per kg, 10%, scrap EAF route average (worldsteel, crude), SRMW
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.13.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 7.363463814921198
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C009
+  label: Break-even minutes per kg, 10%, EAF hot-rolled sheet (Nucor EPD avg), NYUP
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.16.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 66.1332919921639
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C010
+  label: Break-even minutes per kg, 10%, EAF hot-rolled sheet (Nucor EPD avg), RFCE
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.18.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 26.79766905156441
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C011
+  label: Break-even minutes per kg, 10%, EAF hot-rolled sheet (Nucor EPD avg), US
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.19.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 20.829113108960172
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C012
+  label: Break-even minutes per kg, 10%, EAF hot-rolled sheet (Nucor EPD avg), SRMW
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.21.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 12.860133986622936
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C013
+  label: Break-even minutes per kg, 10%, fabricated plate (AISC EPD), NYUP
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.24.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 92.26660898906738
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C014
+  label: Break-even minutes per kg, 10%, fabricated plate (AISC EPD), RFCE
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.26.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 37.38707053161809
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C015
+  label: Break-even minutes per kg, 10%, fabricated plate (AISC EPD), US
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.27.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 29.059972321371855
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C016
+  label: Break-even minutes per kg, 10%, fabricated plate (AISC EPD), SRMW
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.29.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 17.941961126498132
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C017
+  label: Break-even minutes per kg, 10%, BF-BOF hot-rolled coil (Cliffs Burns Harbor), NYUP
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.32.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 108.79993198710835
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C018
+  label: Break-even minutes per kg, 10%, BF-BOF hot-rolled coil (Cliffs Burns Harbor), RFCE
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.34.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 44.086487794509196
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C019
+  label: Break-even minutes per kg, 10%, BF-BOF hot-rolled coil (Cliffs Burns Harbor), US
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.35.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 34.267250598611895
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C020
+  label: Break-even minutes per kg, 10%, BF-BOF hot-rolled coil (Cliffs Burns Harbor), SRMW
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.37.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 21.156994623153864
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C021
+  label: Break-even minutes per kg, 10%, BF-BOF route average (worldsteel, crude), NYUP
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.40.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 141.8665779831903
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C022
+  label: Break-even minutes per kg, 10%, BF-BOF route average (worldsteel, crude), RFCE
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.42.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 57.4853223202914
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C023
+  label: Break-even minutes per kg, 10%, BF-BOF route average (worldsteel, crude), US
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.43.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 44.68180715309199
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C024
+  label: Break-even minutes per kg, 10%, BF-BOF route average (worldsteel, crude), SRMW
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.45.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 27.587061616465334
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C025
+  label: Break-even minutes per kg, 10%, secondary Al ingot (AA EPD), NYUP
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.48.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 28.05331579667598
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C026
+  label: Break-even minutes per kg, 10%, secondary Al ingot (AA EPD), RFCE
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.50.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 11.367398323486196
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C027
+  label: Break-even minutes per kg, 10%, secondary Al ingot (AA EPD), US
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.51.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 8.83557539944601
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C028
+  label: Break-even minutes per kg, 10%, secondary Al ingot (AA EPD), SRMW
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.53.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 5.455185868519084
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C029
+  label: Break-even minutes per kg, 10%, primary Al ingot (AA EPD), NYUP
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.56.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 453.8663829462216
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C030
+  label: Break-even minutes per kg, 10%, primary Al ingot (AA EPD), RFCE
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.58.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 183.90980937807512
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C031
+  label: Break-even minutes per kg, 10%, primary Al ingot (AA EPD), US
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.59.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 142.94818754617023
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C032
+  label: Break-even minutes per kg, 10%, primary Al ingot (AA EPD), SRMW
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: rows.61.breakeven_min_per_kg_10pct
+  format: '{:.0f}'
+  pinned: 88.25785502109774
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C033
+  label: Steel break-even, lowest across table
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: steel_breakeven_10pct_min
+  format: '{:.1f}'
+  pinned: 5.857390427433256
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C034
+  label: Steel break-even, highest across table
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: steel_breakeven_10pct_max
+  format: '{:.1f}'
+  pinned: 141.8665779831903
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+  - README.md
+- id: C035
+  label: EAF bar SRMW break-even
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: eaf_bar_srmw_10pct
+  format: '{:.1f}'
+  pinned: 7.0315893894599615
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+  - README.md
+- id: C036
+  label: Route swap cut, pct
+  kind: measured
+  source: results/rule_b_route_vs_grid.json
+  path: route_cut_pct
+  format: '{:.0f}%'
+  pinned: 70.46998425133535
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C037
+  label: Grid swap cut, pct
+  kind: measured
+  source: results/rule_b_route_vs_grid.json
+  path: grid_cut_pct
+  format: '{:.0f}%'
+  pinned: 3.118828872714204
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C038
+  label: Route to grid ratio
+  kind: measured
+  source: results/rule_b_route_vs_grid.json
+  path: route_to_grid_ratio
+  format: '{:.1f} times'
+  pinned: 22.595014708199702
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+  - README.md
+- id: C039
+  label: Utilization of nameplate, metered fleet
+  kind: measured
+  source: results/rule_c_nameplate.json
+  path: utilization_of_nameplate
+  format: '{:.1%}'
+  pinned: 0.085
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C040
+  label: Machining share, measured power
+  kind: measured
+  source: results/rule_c_nameplate.json
+  path: share_measured
+  format: '{:.1%}'
+  pinned: 0.10389238342525915
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+  - README.md
+- id: C041
+  label: Machining share, nameplate
+  kind: measured
+  source: results/rule_c_nameplate.json
+  path: share_nameplate
+  format: '{:.1%}'
+  pinned: 0.5769826733338926
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+  - README.md
+- id: C042
+  label: Chip fraction, pump set
+  kind: identity
+  source: results/rule_d_chips.json
+  path: parts.set.chip_fraction
+  format: '{:.0%}'
+  pinned: 0.7860717264386989
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C043
+  label: Chip fraction, body
+  kind: identity
+  source: results/rule_d_chips.json
+  path: parts.body.chip_fraction
+  format: '{:.0%}'
+  pinned: 0.7643617021276595
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C044
+  label: Chip fraction, lid
+  kind: identity
+  source: results/rule_d_chips.json
+  path: parts.lid.chip_fraction
+  format: '{:.0%}'
+  pinned: 0.8648648648648649
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C045
+  label: Pump set stock mass
+  kind: measured
+  source: results/rule_d_chips.json
+  path: parts.set.stock_kg
+  format: '{:.3f} kg'
+  pinned: 2.3979999999999997
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C046
+  label: Pump set finished mass
+  kind: measured
+  source: results/rule_d_chips.json
+  path: parts.set.finished_kg
+  format: '{:.3f} kg'
+  pinned: 0.513
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C047
+  label: MISO July 2024 lowest hour
+  kind: cited
+  source: results/hourly_vs_annual.json
+  path: all_hours_min
+  format: '{:.3f}'
+  pinned: 0.36996354474310006
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C048
+  label: MISO July 2024 highest hour
+  kind: cited
+  source: results/hourly_vs_annual.json
+  path: all_hours_max
+  format: '{:.3f}'
+  pinned: 0.5511873043292
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C049
+  label: MISO hour spread
+  kind: cited
+  source: results/hourly_vs_annual.json
+  path: max_over_min_pct
+  format: '{:.0f}%'
+  pinned: 48.984220786385976
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C050
+  label: MISO weekday day shift mean
+  kind: cited
+  source: results/hourly_vs_annual.json
+  path: day_shift_weekday_mean
+  format: '{:.3f}'
+  pinned: 0.4718165527939158
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C051
+  label: MISO all hours mean
+  kind: cited
+  source: results/hourly_vs_annual.json
+  path: all_hours_mean
+  format: '{:.3f}'
+  pinned: 0.4737777852621193
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C052
+  label: Fleet mean power, kW
+  kind: measured
+  source: results/rule_a_breakeven.json
+  path: power_kw
+  format: '{:.3f} kW'
+  pinned: 1.135
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C053
+  label: worldsteel 2025 steel/route/bf_bof
+  kind: cited
+  source: src/cradlecut/data/materials/worldsteel_2025.yaml
+  path: factors.0.kg_co2e_per_kg
+  format: '| {} ('
+  pinned: 2.66
+  tolerance: 1.0e-09
+  appears_in:
+  - docs/DATA-SOURCES.md
+- id: C054
+  label: worldsteel 2025 steel/route/dri_eaf
+  kind: cited
+  source: src/cradlecut/data/materials/worldsteel_2025.yaml
+  path: factors.1.kg_co2e_per_kg
+  format: '| {} ('
+  pinned: 1.66
+  tolerance: 1.0e-09
+  appears_in:
+  - docs/DATA-SOURCES.md
+- id: C055
+  label: worldsteel 2025 steel/route/scrap_eaf
+  kind: cited
+  source: src/cradlecut/data/materials/worldsteel_2025.yaml
+  path: factors.2.kg_co2e_per_kg
+  format: '| {} ('
+  pinned: 0.71
+  tolerance: 1.0e-09
+  appears_in:
+  - docs/DATA-SOURCES.md
+- id: C056
+  label: worldsteel 2025 steel/route/global_average
+  kind: cited
+  source: src/cradlecut/data/materials/worldsteel_2025.yaml
+  path: factors.3.kg_co2e_per_kg
+  format: '| {} ('
+  pinned: 2.18
+  tolerance: 1.0e-09
+  appears_in:
+  - docs/DATA-SOURCES.md
+- id: C057
+  label: EPD steel/epd/nucor-hot-rolled-sheet
+  kind: cited
+  source: src/cradlecut/data/materials/us_steel_epds.yaml
+  path: factors.0.kg_co2e_per_kg
+  format: '| steel/epd/nucor-hot-rolled-sheet | {} |'
+  pinned: 1.24
+  tolerance: 1.0e-09
+  appears_in:
+  - docs/DATA-SOURCES.md
+- id: C058
+  label: EPD steel/epd/nucor-hrs-berkeley
+  kind: cited
+  source: src/cradlecut/data/materials/us_steel_epds.yaml
+  path: factors.1.kg_co2e_per_kg
+  format: '| steel/epd/nucor-hrs-berkeley | {:.5f} |'
+  pinned: 1.58376
+  tolerance: 1.0e-09
+  appears_in:
+  - docs/DATA-SOURCES.md
+- id: C059
+  label: EPD steel/epd/nucor-hrs-gallatin
+  kind: cited
+  source: src/cradlecut/data/materials/us_steel_epds.yaml
+  path: factors.2.kg_co2e_per_kg
+  format: '| steel/epd/nucor-hrs-gallatin | {:.5f} |'
+  pinned: 1.20971
+  tolerance: 1.0e-09
+  appears_in:
+  - docs/DATA-SOURCES.md
+- id: C060
+  label: EPD steel/epd/nucor-hrs-arkansas
+  kind: cited
+  source: src/cradlecut/data/materials/us_steel_epds.yaml
+  path: factors.3.kg_co2e_per_kg
+  format: '| steel/epd/nucor-hrs-arkansas | {:.5f} |'
+  pinned: 1.29611
+  tolerance: 1.0e-09
+  appears_in:
+  - docs/DATA-SOURCES.md
+- id: C061
+  label: EPD steel/epd/nucor-hrs-indiana
+  kind: cited
+  source: src/cradlecut/data/materials/us_steel_epds.yaml
+  path: factors.4.kg_co2e_per_kg
+  format: '| steel/epd/nucor-hrs-indiana | {:.5f} |'
+  pinned: 1.06313
+  tolerance: 1.0e-09
+  appears_in:
+  - docs/DATA-SOURCES.md
+- id: C062
+  label: EPD steel/epd/nucor-hrs-decatur
+  kind: cited
+  source: src/cradlecut/data/materials/us_steel_epds.yaml
+  path: factors.5.kg_co2e_per_kg
+  format: '| steel/epd/nucor-hrs-decatur | {:.5f} |'
+  pinned: 1.0268
+  tolerance: 1.0e-09
+  appears_in:
+  - docs/DATA-SOURCES.md
+- id: C063
+  label: EPD steel/epd/nucor-frostproof-bar
+  kind: cited
+  source: src/cradlecut/data/materials/us_steel_epds.yaml
+  path: factors.6.kg_co2e_per_kg
+  format: '| steel/epd/nucor-frostproof-bar | {} |'
+  pinned: 0.678
+  tolerance: 1.0e-09
+  appears_in:
+  - docs/DATA-SOURCES.md
+- id: C064
+  label: EPD steel/epd/cliffs-burns-harbor-hrc
+  kind: cited
+  source: src/cradlecut/data/materials/us_steel_epds.yaml
+  path: factors.7.kg_co2e_per_kg
+  format: '| steel/epd/cliffs-burns-harbor-hrc | {} |'
+  pinned: 2.04
+  tolerance: 1.0e-09
+  appears_in:
+  - docs/DATA-SOURCES.md
+- id: C065
+  label: EPD steel/epd/cliffs-cleveland-works-hrc
+  kind: cited
+  source: src/cradlecut/data/materials/us_steel_epds.yaml
+  path: factors.8.kg_co2e_per_kg
+  format: '| steel/epd/cliffs-cleveland-works-hrc | {} |'
+  pinned: 2.25
+  tolerance: 1.0e-09
+  appears_in:
+  - docs/DATA-SOURCES.md
+- id: C066
+  label: EPD steel/epd/aisc-fabricated-plate
+  kind: cited
+  source: src/cradlecut/data/materials/us_steel_epds.yaml
+  path: factors.9.kg_co2e_per_kg
+  format: '| steel/epd/aisc-fabricated-plate | {} |'
+  pinned: 1.73
+  tolerance: 1.0e-09
+  appears_in:
+  - docs/DATA-SOURCES.md
+- id: C067
+  label: AA aluminum/epd/na-primary-ingot
+  kind: cited
+  source: src/cradlecut/data/materials/na_aluminum_epds.yaml
+  path: factors.0.kg_co2e_per_kg
+  format: '| aluminum/epd/na-primary-ingot | {} |'
+  pinned: 8.51
+  tolerance: 1.0e-09
+  appears_in:
+  - docs/DATA-SOURCES.md
+- id: C068
+  label: AA aluminum/epd/na-secondary-ingot
+  kind: cited
+  source: src/cradlecut/data/materials/na_aluminum_epds.yaml
+  path: factors.1.kg_co2e_per_kg
+  format: '| aluminum/epd/na-secondary-ingot | {} |'
+  pinned: 0.526
+  tolerance: 1.0e-09
+  appears_in:
+  - docs/DATA-SOURCES.md
+- id: C069
+  label: Base case material factor variance share
+  kind: measured
+  source: results/rule_b_route_vs_grid.json
+  path: base_material_variance_share
+  pinned: 0.9917
+  format: '{:.0%}'
+  tolerance: 1.0e-09
+  appears_in:
+  - FINDINGS.md
+- id: C070
+  label: README example total
+  kind: measured
+  compute: scripts.readme_example:run
+  path: kg_co2e
+  pinned: 1.854025350989391
+  format: '# BRK-100: {:.3g} kg'
+  tolerance: 1.0e-09
+  appears_in:
+  - README.md
+- id: C071
+  label: README P5
+  kind: measured
+  compute: scripts.readme_example:run
+  path: p5
+  pinned: 1.7420631286316095
+  format: 'P95: {:.3g} to'
+  tolerance: 1.0e-09
+  appears_in:
+  - README.md
+- id: C072
+  label: README P95
+  kind: measured
+  compute: scripts.readme_example:run
+  path: p95
+  pinned: 2.0353784600212412
+  format: to {:.3g} kg CO2e (5000
+  tolerance: 1.0e-09
+  appears_in:
+  - README.md
+- id: C073
+  label: README material term
+  kind: measured
+  compute: scripts.readme_example:run
+  path: material
+  pinned: 1.6272
+  format: '| material  | {:.4g}'
+  tolerance: 1.0e-09
+  appears_in:
+  - README.md
+- id: C074
+  label: README mill term
+  kind: measured
+  compute: scripts.readme_example:run
+  path: mill
+  pinned: 0.19284402499847098
+  format: '| mill      | {:.4g}'
+  tolerance: 1.0e-09
+  appears_in:
+  - README.md
+- id: C075
+  label: README material share
+  kind: measured
+  compute: scripts.readme_example:run
+  path: material_share
+  pinned: 0.8777
+  format: '{:.1%} |'
+  tolerance: 1.0e-09
+  appears_in:
+  - README.md

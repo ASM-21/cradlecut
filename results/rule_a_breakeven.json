@@ -1,0 +1,1177 @@
+{
+  "question": "At what machine time per kg of stock does machining reach 5% or 10% of a part's cradle-to-gate footprint?",
+  "power_kw": 1.135,
+  "grid_release": "egrid2023-rev2",
+  "grids_kg_per_kwh": {
+    "NYUP": 0.11013222743600001,
+    "CAMX": 0.1950447191,
+    "RFCE": 0.27179254810400005,
+    "US": 0.349674358033,
+    "RFCW": 0.41553597015700006,
+    "SRMW": 0.566355433182,
+    "MROE": 0.6372972798500001,
+    "HIOA": 0.6798896033930001
+  },
+  "rows": [
+    {
+      "factor_id": "steel/epd/nucor-frostproof-bar",
+      "material": "EAF bar (Nucor Frostproof EPD)",
+      "kg_co2e_per_kg": 0.678,
+      "region": "NYUP",
+      "grid_kg_per_kwh": 0.11013222743600001,
+      "breakeven_min_per_kg_5pct": 17.128410345338885,
+      "breakeven_min_per_kg_10pct": 36.15997739571543,
+      "share_at_min_per_kg": {
+        "1": 0.003063351988738883,
+        "2": 0.006107993044836662,
+        "5": 0.015131349347233808,
+        "10": 0.029811608826707622,
+        "20": 0.0578972087150441,
+        "40": 0.10945715375384706,
+        "60": 0.155666333718698
+      }
+    },
+    {
+      "factor_id": "steel/epd/nucor-frostproof-bar",
+      "material": "EAF bar (Nucor Frostproof EPD)",
+      "kg_co2e_per_kg": 0.678,
+      "region": "CAMX",
+      "grid_kg_per_kwh": 0.1950447191,
+      "breakeven_min_per_kg_5pct": 9.671576818251818,
+      "breakeven_min_per_kg_10pct": 20.41777328297606,
+      "share_at_min_per_kg": {
+        "1": 0.005412428117287945,
+        "2": 0.010766582878676231,
+        "5": 0.026488668529094164,
+        "10": 0.0516102502466999,
+        "20": 0.09815471128128034,
+        "40": 0.17876299263290066,
+        "60": 0.24614378879761947
+      }
+    },
+    {
+      "factor_id": "steel/epd/nucor-frostproof-bar",
+      "material": "EAF bar (Nucor Frostproof EPD)",
+      "kg_co2e_per_kg": 0.678,
+      "region": "RFCE",
+      "grid_kg_per_kwh": 0.27179254810400005,
+      "breakeven_min_per_kg_5pct": 6.9405507874637555,
+      "breakeven_min_per_kg_10pct": 14.652273884645707,
+      "share_at_min_per_kg": {
+        "1": 0.007526127046273323,
+        "2": 0.014939815145712177,
+        "5": 0.03653089073230712,
+        "10": 0.07048683461136043,
+        "20": 0.1316911751407959,
+        "40": 0.23273341355588803,
+        "60": 0.3127109741040238
+      }
+    },
+    {
+      "factor_id": "steel/epd/nucor-frostproof-bar",
+      "material": "EAF bar (Nucor Frostproof EPD)",
+      "kg_co2e_per_kg": 0.678,
+      "region": "US",
+      "grid_kg_per_kwh": 0.349674358033,
+      "breakeven_min_per_kg_5pct": 5.394704931700976,
+      "breakeven_min_per_kg_10pct": 11.388821522479839,
+      "share_at_min_per_kg": {
+        "1": 0.009661892347661148,
+        "2": 0.019138867022494753,
+        "5": 0.0465118902330345,
+        "10": 0.08888936794149056,
+        "20": 0.16326611418666523,
+        "40": 0.28070294869857526,
+        "60": 0.36923214685904343
+      }
+    },
+    {
+      "factor_id": "steel/epd/nucor-frostproof-bar",
+      "material": "EAF bar (Nucor Frostproof EPD)",
+      "kg_co2e_per_kg": 0.678,
+      "region": "RFCW",
+      "grid_kg_per_kwh": 0.41553597015700006,
+      "breakeven_min_per_kg_5pct": 4.539655094256394,
+      "breakeven_min_per_kg_10pct": 9.58371631009683,
+      "share_at_min_per_kg": {
+        "1": 0.011460865292769396,
+        "2": 0.022662004405780003,
+        "5": 0.05479245086992346,
+        "10": 0.10389238342525915,
+        "20": 0.18822918789038526,
+        "40": 0.31682303348325,
+        "60": 0.4102467416429118
+      }
+    },
+    {
+      "factor_id": "steel/epd/nucor-frostproof-bar",
+      "material": "EAF bar (Nucor Frostproof EPD)",
+      "kg_co2e_per_kg": 0.678,
+      "region": "SRMW",
+      "grid_kg_per_kwh": 0.566355433182,
+      "breakeven_min_per_kg_5pct": 3.330752868691561,
+      "breakeven_min_per_kg_10pct": 7.0315893894599615,
+      "share_at_min_per_kg": {
+        "1": 0.015555896695126387,
+        "2": 0.030635234841822446,
+        "5": 0.07322326904015927,
+        "10": 0.13645486666655435,
+        "20": 0.2401412861503305,
+        "40": 0.3872805281659181,
+        "60": 0.48667995687560245
+      }
+    },
+    {
+      "factor_id": "steel/epd/nucor-frostproof-bar",
+      "material": "EAF bar (Nucor Frostproof EPD)",
+      "kg_co2e_per_kg": 0.678,
+      "region": "MROE",
+      "grid_kg_per_kwh": 0.6372972798500001,
+      "breakeven_min_per_kg_5pct": 2.959984364304827,
+      "breakeven_min_per_kg_10pct": 6.24885588019908,
+      "share_at_min_per_kg": {
+        "1": 0.017470391161294625,
+        "2": 0.034340834510878916,
+        "5": 0.08164637908817786,
+        "10": 0.15096686064257958,
+        "20": 0.26233050803616614,
+        "40": 0.41562888065547776,
+        "60": 0.5161747534778985
+      }
+    },
+    {
+      "factor_id": "steel/epd/nucor-frostproof-bar",
+      "material": "EAF bar (Nucor Frostproof EPD)",
+      "kg_co2e_per_kg": 0.678,
+      "region": "HIOA",
+      "grid_kg_per_kwh": 0.6798896033930001,
+      "breakeven_min_per_kg_5pct": 2.7745533603631216,
+      "breakeven_min_per_kg_10pct": 5.857390427433256,
+      "share_at_min_per_kg": {
+        "1": 0.018616249052389382,
+        "2": 0.036552036293762115,
+        "5": 0.08663031889388126,
+        "10": 0.15944763805608753,
+        "20": 0.2750406880355805,
+        "40": 0.4314226057512377,
+        "60": 0.532308868969252
+      }
+    },
+    {
+      "factor_id": "steel/route/scrap_eaf",
+      "material": "scrap EAF route average (worldsteel, crude)",
+      "kg_co2e_per_kg": 0.71,
+      "region": "NYUP",
+      "grid_kg_per_kwh": 0.11013222743600001,
+      "breakeven_min_per_kg_5pct": 17.936830892611514,
+      "breakeven_min_per_kg_10pct": 37.8666429955132,
+      "share_at_min_per_kg": {
+        "1": 0.0029256893601228105,
+        "2": 0.005834309343475748,
+        "5": 0.01445923389358213,
+        "10": 0.028506288691535372,
+        "20": 0.055432405236531986,
+        "40": 0.10504207557301423,
+        "60": 0.14970067837397602
+      }
+    },
+    {
+      "factor_id": "steel/route/scrap_eaf",
+      "material": "scrap EAF route average (worldsteel, crude)",
+      "kg_co2e_per_kg": 0.71,
+      "region": "CAMX",
+      "grid_kg_per_kwh": 0.1950447191,
+      "breakeven_min_per_kg_5pct": 10.128052420293201,
+      "breakeven_min_per_kg_10pct": 21.381443998396758,
+      "share_at_min_per_kg": {
+        "1": 0.0051697488058066125,
+        "2": 0.010286319921482993,
+        "5": 0.025325047492899412,
+        "10": 0.04939906140949862,
+        "20": 0.09414733293766882,
+        "40": 0.17209260600196005,
+        "60": 0.23768683553329784
+      }
+    },
+    {
+      "factor_id": "steel/route/scrap_eaf",
+      "material": "scrap EAF route average (worldsteel, crude)",
+      "kg_co2e_per_kg": 0.71,
+      "region": "RFCE",
+      "grid_kg_per_kwh": 0.27179254810400005,
+      "breakeven_min_per_kg_5pct": 7.268128405751129,
+      "breakeven_min_per_kg_10pct": 15.343826634363495,
+      "share_at_min_per_kg": {
+        "1": 0.007189359992319984,
+        "2": 0.014276084076930288,
+        "5": 0.03494195868238224,
+        "10": 0.06752447978216666,
+        "20": 0.12650666295904586,
+        "40": 0.2245999373439037,
+        "60": 0.30288583610957265
+      }
+    },
+    {
+      "factor_id": "steel/route/scrap_eaf",
+      "material": "scrap EAF route average (worldsteel, crude)",
+      "kg_co2e_per_kg": 0.71,
+      "region": "US",
+      "grid_kg_per_kwh": 0.349674358033,
+      "breakeven_min_per_kg_5pct": 5.649322273610165,
+      "breakeven_min_per_kg_10pct": 11.926347022065906,
+      "share_at_min_per_kg": {
+        "1": 0.009230446318635364,
+        "2": 0.018292048862190425,
+        "5": 0.04450888413050101,
+        "10": 0.08522451997629935,
+        "20": 0.157063388096245,
+        "40": 0.27148622921111804,
+        "60": 0.35855761622478066
+      }
+    },
+    {
+      "factor_id": "steel/route/scrap_eaf",
+      "material": "scrap EAF route average (worldsteel, crude)",
+      "kg_co2e_per_kg": 0.71,
+      "region": "RFCW",
+      "grid_kg_per_kwh": 0.41553597015700006,
+      "breakeven_min_per_kg_5pct": 4.753916101654924,
+      "breakeven_min_per_kg_10pct": 10.03604510349373,
+      "share_at_min_per_kg": {
+        "1": 0.010949975417860275,
+        "2": 0.021662744317955545,
+        "5": 0.052452464310094454,
+        "10": 0.09967664305765712,
+        "20": 0.1812835503725998,
+        "40": 0.30692639428597723,
+        "60": 0.3991367843978934
+      }
+    },
+    {
+      "factor_id": "steel/route/scrap_eaf",
+      "material": "scrap EAF route average (worldsteel, crude)",
+      "kg_co2e_per_kg": 0.71,
+      "region": "SRMW",
+      "grid_kg_per_kwh": 0.566355433182,
+      "breakeven_min_per_kg_5pct": 3.4879565439100406,
+      "breakeven_min_per_kg_10pct": 7.363463814921198,
+      "share_at_min_per_kg": {
+        "1": 0.014865208016597098,
+        "2": 0.02929494064664791,
+        "5": 0.07015458980019001,
+        "10": 0.13111113192214344,
+        "20": 0.23182714451645603,
+        "40": 0.3763955771691619,
+        "60": 0.4751678307921314
+      }
+    },
+    {
+      "factor_id": "steel/route/scrap_eaf",
+      "material": "scrap EAF route average (worldsteel, crude)",
+      "kg_co2e_per_kg": 0.71,
+      "region": "MROE",
+      "grid_kg_per_kwh": 0.6372972798500001,
+      "breakeven_min_per_kg_5pct": 3.0996886410861753,
+      "breakeven_min_per_kg_10pct": 6.543787131181926,
+      "share_at_min_per_kg": {
+        "1": 0.01669613975537307,
+        "2": 0.03284391295001931,
+        "5": 0.07825450609581185,
+        "10": 0.14515034373314883,
+        "20": 0.253504432020627,
+        "40": 0.4044731323557944,
+        "60": 0.5046508446025054
+      }
+    },
+    {
+      "factor_id": "steel/route/scrap_eaf",
+      "material": "scrap EAF route average (worldsteel, crude)",
+      "kg_co2e_per_kg": 0.71,
+      "region": "HIOA",
+      "grid_kg_per_kwh": 0.6798896033930001,
+      "breakeven_min_per_kg_5pct": 2.9055057313537107,
+      "breakeven_min_per_kg_10pct": 6.133845432857833,
+      "share_at_min_per_kg": {
+        "1": 0.017792135194025727,
+        "2": 0.0349622178808327,
+        "5": 0.08305012011057868,
+        "10": 0.15336339208770747,
+        "20": 0.2659411476726408,
+        "40": 0.42014772671155864,
+        "60": 0.5208124967839617
+      }
+    },
+    {
+      "factor_id": "steel/epd/nucor-hot-rolled-sheet",
+      "material": "EAF hot-rolled sheet (Nucor EPD avg)",
+      "kg_co2e_per_kg": 1.24,
+      "region": "NYUP",
+      "grid_kg_per_kwh": 0.11013222743600001,
+      "breakeven_min_per_kg_5pct": 31.326296206814476,
+      "breakeven_min_per_kg_10pct": 66.1332919921639,
+      "share_at_min_per_kg": {
+        "1": 0.001677290546914415,
+        "2": 0.0033489639083234416,
+        "5": 0.008330561645378947,
+        "10": 0.016523473476367234,
+        "20": 0.03250977258765954,
+        "40": 0.06297232907768817,
+        "60": 0.09157514357816199
+      }
+    },
+    {
+      "factor_id": "steel/epd/nucor-hot-rolled-sheet",
+      "material": "EAF hot-rolled sheet (Nucor EPD avg)",
+      "kg_co2e_per_kg": 1.24,
+      "region": "CAMX",
+      "grid_kg_per_kwh": 0.1950447191,
+      "breakeven_min_per_kg_5pct": 17.68842957910362,
+      "breakeven_min_per_kg_10pct": 37.34224022255208,
+      "share_at_min_per_kg": {
+        "1": 0.0029666533742534295,
+        "2": 0.005915756748786808,
+        "5": 0.014659310499437604,
+        "10": 0.028895039640885908,
+        "20": 0.056167127894738635,
+        "40": 0.10636030304540296,
+        "60": 0.15148448661650032
+      }
+    },
+    {
+      "factor_id": "steel/epd/nucor-hot-rolled-sheet",
+      "material": "EAF hot-rolled sheet (Nucor EPD avg)",
+      "kg_co2e_per_kg": 1.24,
+      "region": "RFCE",
+      "grid_kg_per_kwh": 0.27179254810400005,
+      "breakeven_min_per_kg_5pct": 12.693632708635775,
+      "breakeven_min_per_kg_10pct": 26.79766905156441,
+      "share_at_min_per_kg": {
+        "1": 0.0041291768128988065,
+        "2": 0.008224393650236902,
+        "5": 0.020310422757649788,
+        "10": 0.03981224204836735,
+        "20": 0.07657582867064469,
+        "40": 0.14225812363853738,
+        "60": 0.1992170626902576
+      }
+    },
+    {
+      "factor_id": "steel/epd/nucor-hot-rolled-sheet",
+      "material": "EAF hot-rolled sheet (Nucor EPD avg)",
+      "kg_co2e_per_kg": 1.24,
+      "region": "US",
+      "grid_kg_per_kwh": 0.349674358033,
+      "breakeven_min_per_kg_5pct": 9.866421998981133,
+      "breakeven_min_per_kg_10pct": 20.829113108960172,
+      "share_at_min_per_kg": {
+        "1": 0.005306108948184551,
+        "2": 0.010556205519801609,
+        "5": 0.025979151899482397,
+        "10": 0.05064265068424634,
+        "20": 0.09640318837478104,
+        "40": 0.17585353526321149,
+        "60": 0.2424614512142776
+      }
+    },
+    {
+      "factor_id": "steel/epd/nucor-hot-rolled-sheet",
+      "material": "EAF hot-rolled sheet (Nucor EPD avg)",
+      "kg_co2e_per_kg": 1.24,
+      "region": "RFCW",
+      "grid_kg_per_kwh": 0.41553597015700006,
+      "breakeven_min_per_kg_5pct": 8.302614036693107,
+      "breakeven_min_per_kg_10pct": 17.527740744129893,
+      "share_at_min_per_kg": {
+        "1": 0.006299225823935749,
+        "2": 0.012519587936238509,
+        "5": 0.03072202912282199,
+        "10": 0.05961263707338717,
+        "20": 0.11251779185653196,
+        "40": 0.2022759414368845,
+        "60": 0.275545771941152
+      }
+    },
+    {
+      "factor_id": "steel/epd/nucor-hot-rolled-sheet",
+      "material": "EAF hot-rolled sheet (Nucor EPD avg)",
+      "kg_co2e_per_kg": 1.24,
+      "region": "SRMW",
+      "grid_kg_per_kwh": 0.566355433182,
+      "breakeven_min_per_kg_5pct": 6.091642414716127,
+      "breakeven_min_per_kg_10pct": 12.860133986622936,
+      "share_at_min_per_kg": {
+        "1": 0.008565955717737626,
+        "2": 0.016986406628492105,
+        "5": 0.04141088341444597,
+        "10": 0.0795284245132396,
+        "20": 0.14733919498062137,
+        "40": 0.2568363316187589,
+        "60": 0.34141110902074784
+      }
+    },
+    {
+      "factor_id": "steel/epd/nucor-hot-rolled-sheet",
+      "material": "EAF hot-rolled sheet (Nucor EPD avg)",
+      "kg_co2e_per_kg": 1.24,
+      "region": "MROE",
+      "grid_kg_per_kwh": 0.6372972798500001,
+      "breakeven_min_per_kg_5pct": 5.413540725277263,
+      "breakeven_min_per_kg_10pct": 11.428585975585335,
+      "share_at_min_per_kg": {
+        "1": 0.009628598591136826,
+        "2": 0.019073545667333183,
+        "5": 0.04635755962260124,
+        "10": 0.08860749214507785,
+        "20": 0.16279052419615206,
+        "40": 0.2799997433909098,
+        "60": 0.36842075645300204
+      }
+    },
+    {
+      "factor_id": "steel/epd/nucor-hot-rolled-sheet",
+      "material": "EAF hot-rolled sheet (Nucor EPD avg)",
+      "kg_co2e_per_kg": 1.24,
+      "region": "HIOA",
+      "grid_kg_per_kwh": 0.6798896033930001,
+      "breakeven_min_per_kg_5pct": 5.074404375885353,
+      "breakeven_min_per_kg_10pct": 10.712631460202413,
+      "share_at_min_per_kg": {
+        "1": 0.010265498313456946,
+        "2": 0.020322377297045634,
+        "5": 0.049303011636090195,
+        "10": 0.09397287740405155,
+        "20": 0.17180111014643246,
+        "40": 0.29322571664907127,
+        "60": 0.3835981532740806
+      }
+    },
+    {
+      "factor_id": "steel/epd/aisc-fabricated-plate",
+      "material": "fabricated plate (AISC EPD)",
+      "kg_co2e_per_kg": 1.73,
+      "region": "NYUP",
+      "grid_kg_per_kwh": 0.11013222743600001,
+      "breakeven_min_per_kg_5pct": 43.70523583692665,
+      "breakeven_min_per_kg_10pct": 92.26660898906738,
+      "share_at_min_per_kg": {
+        "1": 0.0012027912248821176,
+        "2": 0.0024026925122943577,
+        "5": 0.005985160530149887,
+        "10": 0.01189910301856885,
+        "20": 0.023518358664560444,
+        "40": 0.04595590976061458,
+        "60": 0.06738548402930876
+      }
+    },
+    {
+      "factor_id": "steel/epd/aisc-fabricated-plate",
+      "material": "fabricated plate (AISC EPD)",
+      "kg_co2e_per_kg": 1.73,
+      "region": "CAMX",
+      "grid_kg_per_kwh": 0.1950447191,
+      "breakeven_min_per_kg_5pct": 24.67821223536231,
+      "breakeven_min_per_kg_10pct": 52.09844805243154,
+      "share_at_min_per_kg": {
+        "1": 0.0021281756232237785,
+        "2": 0.0042473122201164846,
+        "5": 0.010551060080667507,
+        "10": 0.020881795086782187,
+        "20": 0.04090932992885251,
+        "40": 0.0786030612899756,
+        "60": 0.11344599084905815
+      }
+    },
+    {
+      "factor_id": "steel/epd/aisc-fabricated-plate",
+      "material": "fabricated plate (AISC EPD)",
+      "kg_co2e_per_kg": 1.73,
+      "region": "RFCE",
+      "grid_kg_per_kwh": 0.27179254810400005,
+      "breakeven_min_per_kg_5pct": 17.709664988661203,
+      "breakeven_min_per_kg_10pct": 37.38707053161809,
+      "share_at_min_per_kg": {
+        "1": 0.0029631066426031695,
+        "2": 0.005908705161692545,
+        "5": 0.014641990100504902,
+        "10": 0.02886139198527462,
+        "20": 0.056103557214026926,
+        "40": 0.10624631804484518,
+        "60": 0.15133033178683952
+      }
+    },
+    {
+      "factor_id": "steel/epd/aisc-fabricated-plate",
+      "material": "fabricated plate (AISC EPD)",
+      "kg_co2e_per_kg": 1.73,
+      "region": "US",
+      "grid_kg_per_kwh": 0.349674358033,
+      "breakeven_min_per_kg_5pct": 13.765250046965614,
+      "breakeven_min_per_kg_10pct": 29.059972321371855,
+      "share_at_min_per_kg": {
+        "1": 0.0038089470131707627,
+        "2": 0.007588987973267758,
+        "5": 0.01875892801452891,
+        "10": 0.036827020600621194,
+        "20": 0.07103792603570025,
+        "40": 0.132652494013237,
+        "60": 0.1866021225477914
+      }
+    },
+    {
+      "factor_id": "steel/epd/aisc-fabricated-plate",
+      "material": "fabricated plate (AISC EPD)",
+      "kg_co2e_per_kg": 1.73,
+      "region": "RFCW",
+      "grid_kg_per_kwh": 0.41553597015700006,
+      "breakeven_min_per_kg_5pct": 11.583485712483125,
+      "breakeven_min_per_kg_10pct": 24.454025393019936,
+      "share_at_min_per_kg": {
+        "1": 0.004523122071494531,
+        "2": 0.009005511116891162,
+        "5": 0.02221370908604525,
+        "10": 0.04346196668778075,
+        "20": 0.08330340362234824,
+        "40": 0.15379514795910074,
+        "60": 0.21421974337462096
+      }
+    },
+    {
+      "factor_id": "steel/epd/aisc-fabricated-plate",
+      "material": "fabricated plate (AISC EPD)",
+      "kg_co2e_per_kg": 1.73,
+      "region": "SRMW",
+      "grid_kg_per_kwh": 0.566355433182,
+      "breakeven_min_per_kg_5pct": 8.498823691499114,
+      "breakeven_min_per_kg_10pct": 17.941961126498132,
+      "share_at_min_per_kg": {
+        "1": 0.006154692655560188,
+        "2": 0.012234088257971565,
+        "5": 0.03003406160431018,
+        "10": 0.05831663771881716,
+        "20": 0.11020640825323816,
+        "40": 0.19853318704335937,
+        "60": 0.2709076963859958
+      }
+    },
+    {
+      "factor_id": "steel/epd/aisc-fabricated-plate",
+      "material": "fabricated plate (AISC EPD)",
+      "kg_co2e_per_kg": 1.73,
+      "region": "MROE",
+      "grid_kg_per_kwh": 0.6372972798500001,
+      "breakeven_min_per_kg_5pct": 7.552762463491666,
+      "breakeven_min_per_kg_10pct": 15.944720756260185,
+      "share_at_min_per_kg": {
+        "1": 0.006920296128468523,
+        "2": 0.01374546953731399,
+        "5": 0.03366946983534608,
+        "10": 0.06514552440193346,
+        "20": 0.12232229852068692,
+        "40": 0.21798069713471394,
+        "60": 0.29483669188326717
+      }
+    },
+    {
+      "factor_id": "steel/epd/aisc-fabricated-plate",
+      "material": "fabricated plate (AISC EPD)",
+      "kg_co2e_per_kg": 1.73,
+      "region": "HIOA",
+      "grid_kg_per_kwh": 0.6798896033930001,
+      "breakeven_min_per_kg_5pct": 7.07961255667876,
+      "breakeven_min_per_kg_10pct": 14.94584873076627,
+      "share_at_min_per_kg": {
+        "1": 0.007379385498663667,
+        "2": 0.014650658143080409,
+        "5": 0.03583904692078564,
+        "10": 0.06919809989268803,
+        "20": 0.12943924965753908,
+        "40": 0.22920975997033355,
+        "60": 0.30846324659916785
+      }
+    },
+    {
+      "factor_id": "steel/epd/cliffs-burns-harbor-hrc",
+      "material": "BF-BOF hot-rolled coil (Cliffs Burns Harbor)",
+      "kg_co2e_per_kg": 2.04,
+      "region": "NYUP",
+      "grid_kg_per_kwh": 0.11013222743600001,
+      "breakeven_min_per_kg_5pct": 51.53680988863027,
+      "breakeven_min_per_kg_10pct": 108.79993198710835,
+      "share_at_min_per_kg": {
+        "1": 0.0010202005962876286,
+        "2": 0.0020383216955660146,
+        "5": 0.005080271397800784,
+        "10": 0.010109185390208627,
+        "20": 0.02001602507218745,
+        "40": 0.039246491388742435,
+        "60": 0.05773675456273354
+      }
+    },
+    {
+      "factor_id": "steel/epd/cliffs-burns-harbor-hrc",
+      "material": "BF-BOF hot-rolled coil (Cliffs Burns Harbor)",
+      "kg_co2e_per_kg": 2.04,
+      "region": "CAMX",
+      "grid_kg_per_kwh": 0.1950447191,
+      "breakeven_min_per_kg_5pct": 29.100319630138213,
+      "breakeven_min_per_kg_10pct": 61.43400810806956,
+      "share_at_min_per_kg": {
+        "1": 0.0018053602384847294,
+        "2": 0.0036042135730935884,
+        "5": 0.008962082046103353,
+        "10": 0.01776495312475745,
+        "20": 0.03490973641844362,
+        "40": 0.06746431150460953,
+        "60": 0.09789428208631856
+      }
+    },
+    {
+      "factor_id": "steel/epd/cliffs-burns-harbor-hrc",
+      "material": "BF-BOF hot-rolled coil (Cliffs Burns Harbor)",
+      "kg_co2e_per_kg": 2.04,
+      "region": "RFCE",
+      "grid_kg_per_kwh": 0.27179254810400005,
+      "breakeven_min_per_kg_5pct": 20.883073165820143,
+      "breakeven_min_per_kg_10pct": 44.086487794509196,
+      "share_at_min_per_kg": {
+        "1": 0.00251396261023994,
+        "2": 0.005015316901311478,
+        "5": 0.012444671297841698,
+        "10": 0.024583410137146575,
+        "20": 0.04798713290478896,
+        "40": 0.09157962230276477,
+        "60": 0.13135472538492954
+      }
+    },
+    {
+      "factor_id": "steel/epd/cliffs-burns-harbor-hrc",
+      "material": "BF-BOF hot-rolled coil (Cliffs Burns Harbor)",
+      "kg_co2e_per_kg": 2.04,
+      "region": "US",
+      "grid_kg_per_kwh": 0.349674358033,
+      "breakeven_min_per_kg_5pct": 16.2318555467109,
+      "breakeven_min_per_kg_10pct": 34.267250598611895,
+      "share_at_min_per_kg": {
+        "1": 0.0032320071575629005,
+        "2": 0.006443189879318307,
+        "5": 0.01595378480114443,
+        "10": 0.031406516792035204,
+        "20": 0.060900365240503455,
+        "40": 0.11480883075518124,
+        "60": 0.16286412618324078
+      }
+    },
+    {
+      "factor_id": "steel/epd/cliffs-burns-harbor-hrc",
+      "material": "BF-BOF hot-rolled coil (Cliffs Burns Harbor)",
+      "kg_co2e_per_kg": 2.04,
+      "region": "RFCW",
+      "grid_kg_per_kwh": 0.41553597015700006,
+      "breakeven_min_per_kg_5pct": 13.659139221656403,
+      "breakeven_min_per_kg_10pct": 28.835960579052404,
+      "share_at_min_per_kg": {
+        "1": 0.0038384231849215925,
+        "2": 0.0076474920590173506,
+        "5": 0.018901901930176344,
+        "10": 0.03710249611737728,
+        "20": 0.07155029759600172,
+        "40": 0.13354538327603127,
+        "60": 0.18777953024506197
+      }
+    },
+    {
+      "factor_id": "steel/epd/cliffs-burns-harbor-hrc",
+      "material": "BF-BOF hot-rolled coil (Cliffs Burns Harbor)",
+      "kg_co2e_per_kg": 2.04,
+      "region": "SRMW",
+      "grid_kg_per_kwh": 0.566355433182,
+      "breakeven_min_per_kg_5pct": 10.021734295178145,
+      "breakeven_min_per_kg_10pct": 21.156994623153864,
+      "share_at_min_per_kg": {
+        "1": 0.00522430687995407,
+        "2": 0.010394310691052495,
+        "5": 0.025586840374941966,
+        "10": 0.04989697481997279,
+        "20": 0.09505118314781065,
+        "40": 0.1736013523579392,
+        "60": 0.23960422020755803
+      }
+    },
+    {
+      "factor_id": "steel/epd/cliffs-burns-harbor-hrc",
+      "material": "BF-BOF hot-rolled coil (Cliffs Burns Harbor)",
+      "kg_co2e_per_kg": 2.04,
+      "region": "MROE",
+      "grid_kg_per_kwh": 0.6372972798500001,
+      "breakeven_min_per_kg_5pct": 8.906147644810982,
+      "breakeven_min_per_kg_10pct": 18.80186725015652,
+      "share_at_min_per_kg": {
+        "1": 0.005874860584552795,
+        "2": 0.011681096356536212,
+        "5": 0.02869987193706487,
+        "10": 0.0557983386991628,
+        "20": 0.10569885678719915,
+        "40": 0.1911892304823858,
+        "60": 0.26176091205089014
+      }
+    },
+    {
+      "factor_id": "steel/epd/cliffs-burns-harbor-hrc",
+      "material": "BF-BOF hot-rolled coil (Cliffs Burns Harbor)",
+      "kg_co2e_per_kg": 2.04,
+      "region": "HIOA",
+      "grid_kg_per_kwh": 0.6798896033930001,
+      "breakeven_min_per_kg_5pct": 8.348213650650099,
+      "breakeven_min_per_kg_10pct": 17.624006595816873,
+      "share_at_min_per_kg": {
+        "1": 0.0062650337565962185,
+        "2": 0.012452054968475942,
+        "5": 0.030559347410554386,
+        "10": 0.059306332017345045,
+        "20": 0.11197201456240133,
+        "40": 0.2013935838240787,
+        "60": 0.27445376234026414
+      }
+    },
+    {
+      "factor_id": "steel/route/bf_bof",
+      "material": "BF-BOF route average (worldsteel, crude)",
+      "kg_co2e_per_kg": 2.66,
+      "region": "NYUP",
+      "grid_kg_per_kwh": 0.11013222743600001,
+      "breakeven_min_per_kg_5pct": 67.19995799203751,
+      "breakeven_min_per_kg_10pct": 141.8665779831903,
+      "share_at_min_per_kg": {
+        "1": 0.0007825955741349701,
+        "2": 0.0015639671944654592,
+        "5": 0.0039007669787815454,
+        "10": 0.007771220238272797,
+        "20": 0.015422588147407913,
+        "40": 0.030376689129095934,
+        "60": 0.04488333020922186
+      }
+    },
+    {
+      "factor_id": "steel/route/bf_bof",
+      "material": "BF-BOF route average (worldsteel, crude)",
+      "kg_co2e_per_kg": 2.66,
+      "region": "CAMX",
+      "grid_kg_per_kwh": 0.1950447191,
+      "breakeven_min_per_kg_5pct": 37.94453441969003,
+      "breakeven_min_per_kg_10pct": 80.1051282193456,
+      "share_at_min_per_kg": {
+        "1": 0.0013851448539413658,
+        "2": 0.00276645776314846,
+        "5": 0.006887563178932849,
+        "10": 0.013680898306435567,
+        "20": 0.026992514763358663,
+        "40": 0.05256613728986783,
+        "60": 0.07682988090109616
+      }
+    },
+    {
+      "factor_id": "steel/route/bf_bof",
+      "material": "BF-BOF route average (worldsteel, crude)",
+      "kg_co2e_per_kg": 2.66,
+      "region": "RFCE",
+      "grid_kg_per_kwh": 0.27179254810400005,
+      "breakeven_min_per_kg_5pct": 27.229889520138034,
+      "breakeven_min_per_kg_10pct": 57.4853223202914,
+      "share_at_min_per_kg": {
+        "1": 0.0019291317967360727,
+        "2": 0.003850834825566167,
+        "5": 0.00957179794461282,
+        "10": 0.018962094551571353,
+        "20": 0.037218449347551565,
+        "40": 0.0717658837845843,
+        "60": 0.10391987484631197
+      }
+    },
+    {
+      "factor_id": "steel/route/bf_bof",
+      "material": "BF-BOF route average (worldsteel, crude)",
+      "kg_co2e_per_kg": 2.66,
+      "region": "US",
+      "grid_kg_per_kwh": 0.349674358033,
+      "breakeven_min_per_kg_5pct": 21.165066546201466,
+      "breakeven_min_per_kg_10pct": 44.68180715309199,
+      "share_at_min_per_kg": {
+        "1": 0.0024805508418929505,
+        "2": 0.004948825869608662,
+        "5": 0.012280900616015705,
+        "10": 0.024263819674049482,
+        "20": 0.04737806648636859,
+        "40": 0.09046984656707092,
+        "60": 0.12983183667868556
+      }
+    },
+    {
+      "factor_id": "steel/route/bf_bof",
+      "material": "BF-BOF route average (worldsteel, crude)",
+      "kg_co2e_per_kg": 2.66,
+      "region": "RFCW",
+      "grid_kg_per_kwh": 0.41553597015700006,
+      "breakeven_min_per_kg_5pct": 17.810446240002957,
+      "breakeven_min_per_kg_10pct": 37.59983095111735,
+      "share_at_min_per_kg": {
+        "1": 0.0029463891654512857,
+        "2": 0.005875466918830961,
+        "5": 0.014560344067236629,
+        "10": 0.028702765986035213,
+        "20": 0.05580380832071148,
+        "40": 0.10570867026795282,
+        "60": 0.15060298477258205
+      }
+    },
+    {
+      "factor_id": "steel/route/bf_bof",
+      "material": "BF-BOF route average (worldsteel, crude)",
+      "kg_co2e_per_kg": 2.66,
+      "region": "SRMW",
+      "grid_kg_per_kwh": 0.566355433182,
+      "breakeven_min_per_kg_5pct": 13.06755550253621,
+      "breakeven_min_per_kg_10pct": 27.587061616465334,
+      "share_at_min_per_kg": {
+        "1": 0.004011496072464316,
+        "2": 0.007990936534405552,
+        "5": 0.019740721062285686,
+        "10": 0.038717137904861455,
+        "20": 0.07454799096307516,
+        "40": 0.1387522783347456,
+        "60": 0.19462601593501921
+      }
+    },
+    {
+      "factor_id": "steel/route/bf_bof",
+      "material": "BF-BOF route average (worldsteel, crude)",
+      "kg_co2e_per_kg": 2.66,
+      "region": "MROE",
+      "grid_kg_per_kwh": 0.6372972798500001,
+      "breakeven_min_per_kg_5pct": 11.612918007449617,
+      "breakeven_min_per_kg_10pct": 24.516160237949187,
+      "share_at_min_per_kg": {
+        "1": 0.004511710190554698,
+        "2": 0.008982892174943054,
+        "5": 0.022158657194873022,
+        "10": 0.04335659056233676,
+        "20": 0.08310982257555666,
+        "40": 0.1534651811723534,
+        "60": 0.21379288949841269
+      }
+    },
+    {
+      "factor_id": "steel/route/bf_bof",
+      "material": "BF-BOF route average (worldsteel, crude)",
+      "kg_co2e_per_kg": 2.66,
+      "region": "HIOA",
+      "grid_kg_per_kwh": 0.6798896033930001,
+      "breakeven_min_per_kg_5pct": 10.885415838592776,
+      "breakeven_min_per_kg_10pct": 22.98032232591808,
+      "share_at_min_per_kg": {
+        "1": 0.004811789247043212,
+        "2": 0.0095774936133043,
+        "5": 0.023604624325182424,
+        "10": 0.046120589462447806,
+        "20": 0.08817451817126935,
+        "40": 0.16205951655521386,
+        "60": 0.22486825452440115
+      }
+    },
+    {
+      "factor_id": "aluminum/epd/na-secondary-ingot",
+      "material": "secondary Al ingot (AA EPD)",
+      "kg_co2e_per_kg": 0.526,
+      "region": "NYUP",
+      "grid_kg_per_kwh": 0.11013222743600001,
+      "breakeven_min_per_kg_5pct": 13.288412745793885,
+      "breakeven_min_per_kg_10pct": 28.05331579667598,
+      "share_at_min_per_kg": {
+        "1": 0.003945086881224285,
+        "2": 0.007859168659273542,
+        "5": 0.019418995902200156,
+        "10": 0.03809816371925474,
+        "20": 0.07339992507598363,
+        "40": 0.13676156176513207,
+        "60": 0.19201238576964527
+      }
+    },
+    {
+      "factor_id": "aluminum/epd/na-secondary-ingot",
+      "material": "secondary Al ingot (AA EPD)",
+      "kg_co2e_per_kg": 0.526,
+      "region": "CAMX",
+      "grid_kg_per_kwh": 0.1950447191,
+      "breakeven_min_per_kg_5pct": 7.503317708555246,
+      "breakeven_min_per_kg_10pct": 15.84033738472774,
+      "share_at_min_per_kg": {
+        "1": 0.006965581284990885,
+        "2": 0.013834795179597086,
+        "5": 0.03388382429544922,
+        "10": 0.06554667652052629,
+        "20": 0.12302919799734108,
+        "40": 0.21910240306616208,
+        "60": 0.29620409057746794
+      }
+    },
+    {
+      "factor_id": "aluminum/epd/na-secondary-ingot",
+      "material": "secondary Al ingot (AA EPD)",
+      "kg_co2e_per_kg": 0.526,
+      "region": "RFCE",
+      "grid_kg_per_kwh": 0.27179254810400005,
+      "breakeven_min_per_kg_5pct": 5.384557100598724,
+      "breakeven_min_per_kg_10pct": 11.367398323486196,
+      "share_at_min_per_kg": {
+        "1": 0.009679925058580499,
+        "2": 0.019174244863824304,
+        "5": 0.04659546293575075,
+        "10": 0.0890419738779456,
+        "20": 0.1635234931503659,
+        "40": 0.28108326838783176,
+        "60": 0.3696707686429469
+      }
+    },
+    {
+      "factor_id": "aluminum/epd/na-secondary-ingot",
+      "material": "secondary Al ingot (AA EPD)",
+      "kg_co2e_per_kg": 0.526,
+      "region": "US",
+      "grid_kg_per_kwh": 0.349674358033,
+      "breakeven_min_per_kg_5pct": 4.185272557632321,
+      "breakeven_min_per_kg_10pct": 8.83557539944601,
+      "share_at_min_per_kg": {
+        "1": 0.012419247168211339,
+        "2": 0.024533802973320813,
+        "5": 0.059157470832591846,
+        "10": 0.11170665828583322,
+        "20": 0.2009642695818272,
+        "40": 0.3346715213297769,
+        "60": 0.43004532107260485
+      }
+    },
+    {
+      "factor_id": "aluminum/epd/na-secondary-ingot",
+      "material": "secondary Al ingot (AA EPD)",
+      "kg_co2e_per_kg": 0.526,
+      "region": "RFCW",
+      "grid_kg_per_kwh": 0.41553597015700006,
+      "breakeven_min_per_kg_5pct": 3.521915309113367,
+      "breakeven_min_per_kg_10pct": 7.435154541461553,
+      "share_at_min_per_kg": {
+        "1": 0.014723986170991908,
+        "2": 0.02902067236343176,
+        "5": 0.06952517971624846,
+        "10": 0.13001130040658584,
+        "20": 0.2301061951500961,
+        "40": 0.3741241139298852,
+        "60": 0.4727521763518058
+      }
+    },
+    {
+      "factor_id": "aluminum/epd/na-secondary-ingot",
+      "material": "secondary Al ingot (AA EPD)",
+      "kg_co2e_per_kg": 0.526,
+      "region": "SRMW",
+      "grid_kg_per_kwh": 0.566355433182,
+      "breakeven_min_per_kg_5pct": 2.584035411403777,
+      "breakeven_min_per_kg_10pct": 5.455185868519084,
+      "share_at_min_per_kg": {
+        "1": 0.019961405494123122,
+        "2": 0.0391414917988054,
+        "5": 0.09242712609968644,
+        "10": 0.1692142640757755,
+        "20": 0.2894495376508833,
+        "40": 0.44895054703451515,
+        "60": 0.5499709427511617
+      }
+    },
+    {
+      "factor_id": "aluminum/epd/na-secondary-ingot",
+      "material": "secondary Al ingot (AA EPD)",
+      "kg_co2e_per_kg": 0.526,
+      "region": "MROE",
+      "grid_kg_per_kwh": 0.6372972798500001,
+      "breakeven_min_per_kg_5pct": 2.29638904959342,
+      "breakeven_min_per_kg_10pct": 4.847932438030554,
+      "share_at_min_per_kg": {
+        "1": 0.02240575425685519,
+        "2": 0.043829476044256056,
+        "5": 0.10281424816988487,
+        "10": 0.18645796123962788,
+        "20": 0.3143102702852008,
+        "40": 0.4782893010749989,
+        "60": 0.5789751432984838
+      }
+    },
+    {
+      "factor_id": "aluminum/epd/na-secondary-ingot",
+      "material": "secondary Al ingot (AA EPD)",
+      "kg_co2e_per_kg": 0.526,
+      "region": "HIOA",
+      "grid_kg_per_kwh": 0.6798896033930001,
+      "breakeven_min_per_kg_5pct": 2.1525295981578196,
+      "breakeven_min_per_kg_10pct": 4.544229151666508,
+      "share_at_min_per_kg": {
+        "1": 0.023867452181640627,
+        "2": 0.04662215237096216,
+        "5": 0.10893706057214636,
+        "10": 0.19647113338594932,
+        "20": 0.3284176741146216,
+        "40": 0.4944494198084334,
+        "60": 0.594659586057759
+      }
+    },
+    {
+      "factor_id": "aluminum/epd/na-primary-ingot",
+      "material": "primary Al ingot (AA EPD)",
+      "kg_co2e_per_kg": 8.51,
+      "region": "NYUP",
+      "grid_kg_per_kwh": 0.11013222743600001,
+      "breakeven_min_per_kg_5pct": 214.9893392903155,
+      "breakeven_min_per_kg_10pct": 453.8663829462216,
+      "share_at_min_per_kg": {
+        "1": 0.00024475026309801805,
+        "2": 0.0004893807501286871,
+        "5": 0.0012225544334131722,
+        "10": 0.0024421232382344994,
+        "20": 0.004872347603162559,
+        "40": 0.009697445879139096,
+        "60": 0.014475978808188657
+      }
+    },
+    {
+      "factor_id": "aluminum/epd/na-primary-ingot",
+      "material": "primary Al ingot (AA EPD)",
+      "kg_co2e_per_kg": 8.51,
+      "region": "CAMX",
+      "grid_kg_per_kwh": 0.1950447191,
+      "breakeven_min_per_kg_5pct": 121.3939804178805,
+      "breakeven_min_per_kg_10pct": 256.27618088219214,
+      "share_at_min_per_kg": {
+        "1": 0.0004333721466741546,
+        "2": 0.000866368833227242,
+        "5": 0.002163111005131619,
+        "10": 0.0043168841107354295,
+        "20": 0.008596657447530178,
+        "40": 0.017046769655742984,
+        "60": 0.025354052140276983
+      }
+    },
+    {
+      "factor_id": "aluminum/epd/na-primary-ingot",
+      "material": "primary Al ingot (AA EPD)",
+      "kg_co2e_per_kg": 8.51,
+      "region": "RFCE",
+      "grid_kg_per_kwh": 0.27179254810400005,
+      "breakeven_min_per_kg_5pct": 87.11517286329875,
+      "breakeven_min_per_kg_10pct": 183.90980937807512,
+      "share_at_min_per_kg": {
+        "1": 0.0006037960837047353,
+        "2": 0.0012068634679739416,
+        "5": 0.0030117065919417476,
+        "10": 0.00600532690126818,
+        "20": 0.011938956466097437,
+        "40": 0.023596198940281476,
+        "60": 0.03498158222372382
+      }
+    },
+    {
+      "factor_id": "aluminum/epd/na-primary-ingot",
+      "material": "primary Al ingot (AA EPD)",
+      "kg_co2e_per_kg": 8.51,
+      "region": "US",
+      "grid_kg_per_kwh": 0.349674358033,
+      "breakeven_min_per_kg_5pct": 67.71229936397538,
+      "breakeven_min_per_kg_10pct": 142.94818754617023,
+      "share_at_min_per_kg": {
+        "1": 0.0007766787070394732,
+        "2": 0.0015521518907553058,
+        "5": 0.003871366304095203,
+        "10": 0.007712873250580352,
+        "20": 0.015307680303221547,
+        "40": 0.030153776239828917,
+        "60": 0.044558855480906316
+      }
+    },
+    {
+      "factor_id": "aluminum/epd/na-primary-ingot",
+      "material": "primary Al ingot (AA EPD)",
+      "kg_co2e_per_kg": 8.51,
+      "region": "RFCW",
+      "grid_kg_per_kwh": 0.41553597015700006,
+      "breakeven_min_per_kg_5pct": 56.98003665504706,
+      "breakeven_min_per_kg_10pct": 120.29118849398822,
+      "share_at_min_per_kg": {
+        "1": 0.0009228321342328026,
+        "2": 0.0018439626005235183,
+        "5": 0.004597190929097711,
+        "10": 0.00915230695567846,
+        "20": 0.01813860384125431,
+        "40": 0.0356309126730302,
+        "60": 0.0525108640046773
+      }
+    },
+    {
+      "factor_id": "aluminum/epd/na-primary-ingot",
+      "material": "primary Al ingot (AA EPD)",
+      "kg_co2e_per_kg": 8.51,
+      "region": "SRMW",
+      "grid_kg_per_kwh": 0.566355433182,
+      "breakeven_min_per_kg_5pct": 41.80635237841472,
+      "breakeven_min_per_kg_10pct": 88.25785502109774,
+      "share_at_min_per_kg": {
+        "1": 0.001257354430795057,
+        "2": 0.0025115509518726094,
+        "5": 0.006255311579055568,
+        "10": 0.012432851796309001,
+        "20": 0.024560348420638495,
+        "40": 0.0479431952612617,
+        "60": 0.07023123791548153
+      }
+    },
+    {
+      "factor_id": "aluminum/epd/na-primary-ingot",
+      "material": "primary Al ingot (AA EPD)",
+      "kg_co2e_per_kg": 8.51,
+      "region": "MROE",
+      "grid_kg_per_kwh": 0.6372972798500001,
+      "breakeven_min_per_kg_5pct": 37.152606106539935,
+      "breakeven_min_per_kg_10pct": 78.43327955825096,
+      "share_at_min_per_kg": {
+        "1": 0.0014146282142392683,
+        "2": 0.0028252597363429516,
+        "5": 0.007033342810475875,
+        "10": 0.013968440788359385,
+        "20": 0.02755202277794551,
+        "40": 0.053626526282260105,
+        "60": 0.07833925827692989
+      }
+    },
+    {
+      "factor_id": "aluminum/epd/na-primary-ingot",
+      "material": "primary Al ingot (AA EPD)",
+      "kg_co2e_per_kg": 8.51,
+      "region": "HIOA",
+      "grid_kg_per_kwh": 0.6798896033930001,
+      "breakeven_min_per_kg_5pct": 34.82514616030997,
+      "breakeven_min_per_kg_10pct": 73.51975300509882,
+      "share_at_min_per_kg": {
+        "1": 0.0015090290253248551,
+        "2": 0.0030135105757228215,
+        "5": 0.00749987501031677,
+        "10": 0.014888091197510016,
+        "20": 0.02933937510281142,
+        "40": 0.05700622323882437,
+        "60": 0.08313959762707891
+      }
+    }
+  ],
+  "steel_breakeven_10pct_min": 5.857390427433256,
+  "steel_breakeven_10pct_max": 141.8665779831903,
+  "eaf_bar_srmw_10pct": 7.0315893894599615,
+  "bfbof_route_nyup_10pct": 141.8665779831903,
+  "eaf_bar_nyup_10pct": 36.15997739571543,
+  "bfbof_hrc_rfcw_10pct": 28.835960579052404,
+  "primary_al_us_10pct": 142.94818754617023,
+  "secondary_al_srmw_10pct": 5.455185868519084
+}

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use cradlecut, please cite it."
+title: "cradlecut: cradle-to-gate carbon of a machined part"
+authors:
+  - family-names: Morrissey
+    given-names: Andrew
+    orcid: "https://orcid.org/0009-0004-8758-2687"
+license: Apache-2.0
+version: 0.1.0

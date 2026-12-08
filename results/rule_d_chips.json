@@ -1,0 +1,24 @@
+{
+  "question": "How much of the material footprint leaves the shop as chips?",
+  "parts": {
+    "body": {
+      "stock_kg": 1.88,
+      "finished_kg": 0.443,
+      "chip_fraction": 0.7643617021276595,
+      "buy_to_fly": 4.243792325056433
+    },
+    "lid": {
+      "stock_kg": 0.518,
+      "finished_kg": 0.07,
+      "chip_fraction": 0.8648648648648649,
+      "buy_to_fly": 7.3999999999999995
+    },
+    "set": {
+      "stock_kg": 2.3979999999999997,
+      "finished_kg": 0.513,
+      "chip_fraction": 0.7860717264386989,
+      "buy_to_fly": 4.674463937621832
+    }
+  },
+  "note": "cut-off approach: chips get no recycling credit inside this boundary"
+}

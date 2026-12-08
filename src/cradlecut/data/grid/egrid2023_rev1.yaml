@@ -1,0 +1,41 @@
+# EPA eGRID2023 (data year 2023), first release (revision 1). Kept so results made with the
+# earlier release can be reproduced; rev2 is the default.
+pack: egrid2023-rev1
+title: "EPA eGRID2023 Summary Tables, first release, Table 1 (subregion output emission rates)"
+source_url: https://www.epa.gov/egrid/summary-data
+locator: "eGRID2023 first release (January 2025), superseded by rev2; EPA no longer links the PDF"
+verified: index
+verified_note: "Values cross-checked against a public copy of the eGRID2023 subregion output rate table; see docs/DATA-GAPS.md"
+checked_on: 2026-12-06
+data_year: 2023
+units: lb/MWh
+default: false
+regions:
+  AKGD: {name: "ASCC Alaska Grid", co2: 899.00, co2e: 904.48, nonbaseload_co2e: 1084.51}
+  AKMS: {name: "ASCC Miscellaneous", co2: 519.45, co2e: 521.36, nonbaseload_co2e: 1553.65}
+  AZNM: {name: "WECC Southwest", co2: 740.81, co2e: 743.43, nonbaseload_co2e: 1264.74}
+  CAMX: {name: "WECC California", co2: 436.66, co2e: 438.20, nonbaseload_co2e: 1037.15}
+  ERCT: {name: "ERCOT All", co2: 738.04, co2e: 740.82, nonbaseload_co2e: 1269.82}
+  FRCC: {name: "FRCC All", co2: 801.89, co2e: 804.48, nonbaseload_co2e: 1036.77}
+  HIMS: {name: "HICC Miscellaneous", co2: 1122.12, co2e: 1132.03, nonbaseload_co2e: 1608.19}
+  HIOA: {name: "HICC Oahu", co2: 1489.36, co2e: 1498.76, nonbaseload_co2e: 1764.60}
+  MROE: {name: "MRO East", co2: 1402.01, co2e: 1409.68, nonbaseload_co2e: 1724.39}
+  MROW: {name: "MRO West", co2: 920.02, co2e: 926.44, nonbaseload_co2e: 1788.45}
+  NEWE: {name: "NPCC New England", co2: 537.24, co2e: 541.13, nonbaseload_co2e: 889.32}
+  NWPP: {name: "WECC Northwest", co2: 631.71, co2e: 635.24, nonbaseload_co2e: 1623.05}
+  NYCW: {name: "NPCC NYC/Westchester", co2: 974.66, co2e: 976.09, nonbaseload_co2e: 1010.00}
+  NYLI: {name: "NPCC Long Island", co2: 1180.68, co2e: 1189.34, nonbaseload_co2e: 1319.57}
+  NYUP: {name: "NPCC Upstate NY", co2: 240.99, co2e: 241.67, nonbaseload_co2e: 911.55}
+  PRMS: {name: "Puerto Rico Miscellaneous", co2: 1542.95, co2e: 1548.41, nonbaseload_co2e: 1642.03}
+  RFCE: {name: "RFC East", co2: 594.74, co2e: 597.00, nonbaseload_co2e: 1180.38}
+  RFCM: {name: "RFC Michigan", co2: 962.08, co2e: 967.40, nonbaseload_co2e: 1517.57}
+  RFCW: {name: "RFC West", co2: 911.32, co2e: 915.95, nonbaseload_co2e: 1767.95}
+  RMPA: {name: "WECC Rockies", co2: 1036.02, co2e: 1041.96, nonbaseload_co2e: 1628.80}
+  SPNO: {name: "SPP North", co2: 861.93, co2e: 867.67, nonbaseload_co2e: 1904.52}
+  SPSO: {name: "SPP South", co2: 891.10, co2e: 894.71, nonbaseload_co2e: 1514.61}
+  SRMV: {name: "SERC Mississippi Valley", co2: 739.42, co2e: 741.44, nonbaseload_co2e: 1149.39}
+  SRMW: {name: "SERC Midwest", co2: 1238.31, co2e: 1247.04, nonbaseload_co2e: 1831.15}
+  SRSO: {name: "SERC South", co2: 840.89, co2e: 844.56, nonbaseload_co2e: 1392.35}
+  SRTV: {name: "SERC Tennessee Valley", co2: 895.69, co2e: 900.91, nonbaseload_co2e: 1675.93}
+  SRVC: {name: "SERC Virginia/Carolina", co2: 590.23, co2e: 593.12, nonbaseload_co2e: 1293.31}
+  US: {name: "U.S. total", co2: 771.52, co2e: 775.22, nonbaseload_co2e: 1400.48}

@@ -1,0 +1,23 @@
+name: ci
+on:
+  push: {branches: [main]}
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix: {python: ["3.10", "3.12", "3.13"]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "${{ matrix.python }}"}
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
+      - run: python scripts/check_results.py
+      - name: quickstart runs
+        run: |
+          cradlecut estimate examples/bracket_eaf_bar.yaml
+          cradlecut factors
+          cradlecut grid --release rev1 > /dev/null
+      - name: no em dashes
+        run: "! grep -rn $'—' --include='*.md' --include='*.py' --include='*.yaml' ."

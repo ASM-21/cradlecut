@@ -1,0 +1,14 @@
+{
+  "question": "For a shop in MISO in July 2024, how much does the hour matter?",
+  "source": "Open Grid Emissions v0.8.0, MISO, consumed CO2e (adjusted), July 2024",
+  "all_hours_mean": 0.4737777852621193,
+  "all_hours_min": 0.36996354474310006,
+  "all_hours_max": 0.5511873043292,
+  "day_shift_weekday_mean": 0.4718165527939158,
+  "night_0_6_mean": 0.4550305504531388,
+  "max_over_min_pct": 48.984220786385976,
+  "egrid_rev2_mrow": 0.42029869004200004,
+  "egrid_rev2_mroe": 0.6372972798500001,
+  "egrid_rev2_rfcw": 0.41553597015700006,
+  "egrid_rev2_srmw": 0.566355433182
+}

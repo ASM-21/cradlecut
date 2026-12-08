@@ -1,0 +1,158 @@
+# Published North American steel EPDs, cradle to gate (A1-A3), GWP 100.
+# Each value was read from the EPD itself on the date shown, except where 'verified' says
+# otherwise. Values are per kg of product (EPDs declare per metric ton; divided by 1000).
+pack: us-steel-epds
+title: "North American steel product EPDs (A1-A3)"
+checked_on: 2026-12-06
+boundary: product_a1_a3
+quality: product_epd
+factors:
+  - id: steel/epd/nucor-hot-rolled-sheet
+    material: steel
+    route: scrap_eaf
+    product_form: hot_rolled_sheet
+    kg_co2e_per_kg: 1.24
+    range: {low: 1.0268, high: 1.58376, kind: reported, note: "lowest and highest of the five mills in Table 6"}
+    declared: "Production-weighted average of five Nucor sheet mills"
+    gwp_method: IPCC AR5
+    source_title: "Nucor Corporation, EPD Hot-Rolled Sheet, ASTM International EPD 449"
+    source_url: https://www.astm.org/v3/assets/blt5eb0a2cb04534832/blte2d18f0ec52ae9d4/697b2235d69bf299e28a4a26/921.Nucor_EPD_Hot_Rolled_Sheet_sv3.00.pdf
+    locator: "Table 2, p. 13 (average); Table 6, p. 16 (by mill)"
+    issued: 2023-04-21
+    valid_years: 5
+    verified: fulltext
+  - id: steel/epd/nucor-hrs-berkeley
+    material: steel
+    route: scrap_eaf
+    product_form: hot_rolled_sheet
+    kg_co2e_per_kg: 1.58376
+    range: {kind: assumed, low_pct: 10, high_pct: 10, note: "single mill value; no spread reported"}
+    mill_match: "nucor.*(berkeley)"
+    declared: "Hot-rolled sheet, Nucor Steel Berkeley (SC)"
+    gwp_method: IPCC AR5
+    source_title: "Nucor Corporation, EPD Hot-Rolled Sheet, ASTM International EPD 449"
+    source_url: https://www.astm.org/v3/assets/blt5eb0a2cb04534832/blte2d18f0ec52ae9d4/697b2235d69bf299e28a4a26/921.Nucor_EPD_Hot_Rolled_Sheet_sv3.00.pdf
+    locator: "Table 6, p. 16 (by mill)"
+    issued: 2023-04-21
+    valid_years: 5
+    verified: fulltext
+  - id: steel/epd/nucor-hrs-gallatin
+    material: steel
+    route: scrap_eaf
+    product_form: hot_rolled_sheet
+    kg_co2e_per_kg: 1.20971
+    range: {kind: assumed, low_pct: 10, high_pct: 10, note: "single mill value; no spread reported"}
+    mill_match: "nucor.*(gallatin)"
+    declared: "Hot-rolled sheet, Nucor Steel Gallatin (KY)"
+    gwp_method: IPCC AR5
+    source_title: "Nucor Corporation, EPD Hot-Rolled Sheet, ASTM International EPD 449"
+    source_url: https://www.astm.org/v3/assets/blt5eb0a2cb04534832/blte2d18f0ec52ae9d4/697b2235d69bf299e28a4a26/921.Nucor_EPD_Hot_Rolled_Sheet_sv3.00.pdf
+    locator: "Table 6, p. 16 (by mill)"
+    issued: 2023-04-21
+    valid_years: 5
+    verified: fulltext
+  - id: steel/epd/nucor-hrs-arkansas
+    material: steel
+    route: scrap_eaf
+    product_form: hot_rolled_sheet
+    kg_co2e_per_kg: 1.29611
+    range: {kind: assumed, low_pct: 10, high_pct: 10, note: "single mill value; no spread reported"}
+    mill_match: "nucor.*(arkansas|hickman)"
+    declared: "Hot-rolled sheet, Nucor Steel Arkansas (Hickman)"
+    gwp_method: IPCC AR5
+    source_title: "Nucor Corporation, EPD Hot-Rolled Sheet, ASTM International EPD 449"
+    source_url: https://www.astm.org/v3/assets/blt5eb0a2cb04534832/blte2d18f0ec52ae9d4/697b2235d69bf299e28a4a26/921.Nucor_EPD_Hot_Rolled_Sheet_sv3.00.pdf
+    locator: "Table 6, p. 16 (by mill)"
+    issued: 2023-04-21
+    valid_years: 5
+    verified: fulltext
+  - id: steel/epd/nucor-hrs-indiana
+    material: steel
+    route: scrap_eaf
+    product_form: hot_rolled_sheet
+    kg_co2e_per_kg: 1.06313
+    range: {kind: assumed, low_pct: 10, high_pct: 10, note: "single mill value; no spread reported"}
+    mill_match: "nucor.*(crawfordsville|nucor.*indiana)"
+    declared: "Hot-rolled sheet, Nucor Steel Indiana (Crawfordsville)"
+    gwp_method: IPCC AR5
+    source_title: "Nucor Corporation, EPD Hot-Rolled Sheet, ASTM International EPD 449"
+    source_url: https://www.astm.org/v3/assets/blt5eb0a2cb04534832/blte2d18f0ec52ae9d4/697b2235d69bf299e28a4a26/921.Nucor_EPD_Hot_Rolled_Sheet_sv3.00.pdf
+    locator: "Table 6, p. 16 (by mill)"
+    issued: 2023-04-21
+    valid_years: 5
+    verified: fulltext
+  - id: steel/epd/nucor-hrs-decatur
+    material: steel
+    route: scrap_eaf
+    product_form: hot_rolled_sheet
+    kg_co2e_per_kg: 1.02680
+    range: {kind: assumed, low_pct: 10, high_pct: 10, note: "single mill value; no spread reported"}
+    mill_match: "nucor.*(decatur)"
+    declared: "Hot-rolled sheet, Nucor Steel Decatur (AL)"
+    gwp_method: IPCC AR5
+    source_title: "Nucor Corporation, EPD Hot-Rolled Sheet, ASTM International EPD 449"
+    source_url: https://www.astm.org/v3/assets/blt5eb0a2cb04534832/blte2d18f0ec52ae9d4/697b2235d69bf299e28a4a26/921.Nucor_EPD_Hot_Rolled_Sheet_sv3.00.pdf
+    locator: "Table 6, p. 16 (by mill)"
+    issued: 2023-04-21
+    valid_years: 5
+    verified: fulltext
+  - id: steel/epd/nucor-frostproof-bar
+    material: steel
+    route: scrap_eaf
+    product_form: bar
+    kg_co2e_per_kg: 0.678
+    range: {kind: assumed, low_pct: 10, high_pct: 15, note: "single mill; no spread reported"}
+    mill_match: "nucor.*frostproof"
+    declared: "Unfabricated rebar and merchant bar, Nucor Steel Florida (Frostproof, FL)"
+    gwp_method: TRACI 2.1
+    source_title: "Nucor, EPD Fabricated Steel Reinforcing Bar and Merchant Bar (Frostproof), ASTM International EPD 439"
+    source_url: https://www.astm.org/v3/assets/blt5eb0a2cb04534832/bltb5bab845063ca56b/697b2238fbbf7d9e2807a4c5/908.Nucor_EPD_Nucor_Frostproof_Bar.pdf
+    locator: "Table 2, p. 13 (unfabricated)"
+    issued: 2023-03-10
+    valid_years: 5
+    verified: fulltext
+  - id: steel/epd/cliffs-burns-harbor-hrc
+    material: steel
+    route: bf_bof
+    product_form: hot_rolled_coil
+    kg_co2e_per_kg: 2.04
+    range: {kind: assumed, low_pct: 10, high_pct: 10, note: "single mill; no spread reported"}
+    mill_match: "burns\\s*harbor"
+    declared: "Hot-rolled coil, Cleveland-Cliffs Burns Harbor"
+    gwp_method: IPCC AR5
+    source_title: "Cleveland-Cliffs, EPD Steel Coil, SCS Global Services SCS-EPD-10189"
+    source_url: https://www.clevelandcliffs.com/_assets/_42506f9617fb1a0582b29f62ce3093e5/clevelandcliffs/db/1184/11775/description/Cleveland-Cliffs_Steel_Coil_EPD_071326.pdf
+    locator: "Tables 5 and 6, p. 14"
+    issued: 2024-06-20
+    valid_years: 5
+    verified: fulltext
+  - id: steel/epd/cliffs-cleveland-works-hrc
+    material: steel
+    route: bf_bof
+    product_form: hot_rolled_coil
+    kg_co2e_per_kg: 2.25
+    range: {kind: assumed, low_pct: 10, high_pct: 10, note: "single mill; no spread reported"}
+    mill_match: "cleveland\\s*works"
+    declared: "Hot-rolled coil, Cleveland-Cliffs Cleveland Works"
+    gwp_method: IPCC AR5
+    source_title: "Cleveland-Cliffs, EPD Steel Coil, SCS Global Services SCS-EPD-10189"
+    source_url: https://www.clevelandcliffs.com/_assets/_42506f9617fb1a0582b29f62ce3093e5/clevelandcliffs/db/1184/11775/description/Cleveland-Cliffs_Steel_Coil_EPD_071326.pdf
+    locator: "Tables 5 and 6, p. 14"
+    issued: 2024-06-20
+    valid_years: 5
+    verified: fulltext
+  - id: steel/epd/aisc-fabricated-plate
+    material: steel
+    route: mixed
+    product_form: plate
+    kg_co2e_per_kg: 1.73
+    range: {kind: assumed, low_pct: 15, high_pct: 15, note: "US industry average across mills"}
+    declared: "Fabricated structural steel plate, US industry average (A3 includes fabrication)"
+    gwp_method: IPCC AR5
+    source_title: "AISC, EPD Fabricated Steel Plate, UL Environment 4789556099.101.1"
+    source_url: https://www.aisc.org/globalassets/why-steel/epd-aisc-plate-2021.pdf
+    locator: "Table 2, p. 8"
+    issued: 2021-01-01
+    valid_years: 5
+    verified: fulltext
+    note: "Validity ran 5 years from 2021-01-01; check for a successor EPD."

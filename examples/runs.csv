@@ -1,0 +1,8 @@
+# Illustrative metered runs (synthetic, for the fit demo). Replace with your own meter data.
+cycle_time_min,removed_volume_cm3,kwh
+10,40,0.097
+15,120,0.155
+20,60,0.168
+25,250,0.262
+30,180,0.271
+12,200,0.177

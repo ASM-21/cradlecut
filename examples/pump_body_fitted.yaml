@@ -1,0 +1,16 @@
+# Same case study, body part, using an idle + cutting model fitted from runs.
+part: PUMP-BODY
+material:
+  material: aluminum
+  recycled_content: 0.5
+  input_mass_kg: 1.880
+  finished_mass_kg: 0.443
+grid:
+  source: egrid
+  region: RFCW
+process:
+  - name: body-programs
+    model: idle_plus_cutting
+    fit: runs_fit.json
+    cycle_time_min: 30
+    removed_mass_kg: 1.437

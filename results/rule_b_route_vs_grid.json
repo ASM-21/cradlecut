@@ -1,0 +1,28 @@
+{
+  "question": "For a 2 kg steel blank machined 20 minutes, does a cleaner mill route or a cleaner grid cut more?",
+  "reference_part": {
+    "stock_kg": 2.0,
+    "cycle_min": 20.0
+  },
+  "power_kw": 1.135,
+  "base_bfbof_srmw": 5.53427113888719,
+  "route_swap_eaf_srmw": 1.63427113888719,
+  "grid_swap_bfbof_nyup": 5.361666692713287,
+  "both_eaf_nyup": 1.4616666927132866,
+  "cut_from_route_swap": 3.9000000000000004,
+  "cut_from_grid_swap": 0.17260444617390291,
+  "route_to_grid_ratio": 22.595014708199702,
+  "route_cut_pct": 70.46998425133535,
+  "grid_cut_pct": 3.118828872714204,
+  "base_p5_p95": [
+    5.129821461627315,
+    6.480779349299473
+  ],
+  "base_variance_shares": {
+    "material.factor": 0.9917,
+    "machining.energy_kwh": 0.0208,
+    "grid egrid:SRMW": 0.0118,
+    "material.mass_kg": 0.0
+  },
+  "base_material_variance_share": 0.9917
+}

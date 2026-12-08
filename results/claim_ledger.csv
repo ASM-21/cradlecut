@@ -1,0 +1,76 @@
+id,kind,status,label,quoted,computed_by,rests_on,appears_in
+C001,measured,active,"Break-even minutes per kg, 10%, EAF bar (Nucor Frostproof EPD), NYUP",36,results/rule_a_breakeven.json:rows.0.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C002,measured,active,"Break-even minutes per kg, 10%, EAF bar (Nucor Frostproof EPD), RFCE",15,results/rule_a_breakeven.json:rows.2.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C003,measured,active,"Break-even minutes per kg, 10%, EAF bar (Nucor Frostproof EPD), US",11,results/rule_a_breakeven.json:rows.3.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C004,measured,active,"Break-even minutes per kg, 10%, EAF bar (Nucor Frostproof EPD), SRMW",7,results/rule_a_breakeven.json:rows.5.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C005,measured,active,"Break-even minutes per kg, 10%, scrap EAF route average (worldsteel, crude), NYUP",38,results/rule_a_breakeven.json:rows.8.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C006,measured,active,"Break-even minutes per kg, 10%, scrap EAF route average (worldsteel, crude), RFCE",15,results/rule_a_breakeven.json:rows.10.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C007,measured,active,"Break-even minutes per kg, 10%, scrap EAF route average (worldsteel, crude), US",12,results/rule_a_breakeven.json:rows.11.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C008,measured,active,"Break-even minutes per kg, 10%, scrap EAF route average (worldsteel, crude), SRMW",7,results/rule_a_breakeven.json:rows.13.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C009,measured,active,"Break-even minutes per kg, 10%, EAF hot-rolled sheet (Nucor EPD avg), NYUP",66,results/rule_a_breakeven.json:rows.16.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C010,measured,active,"Break-even minutes per kg, 10%, EAF hot-rolled sheet (Nucor EPD avg), RFCE",27,results/rule_a_breakeven.json:rows.18.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C011,measured,active,"Break-even minutes per kg, 10%, EAF hot-rolled sheet (Nucor EPD avg), US",21,results/rule_a_breakeven.json:rows.19.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C012,measured,active,"Break-even minutes per kg, 10%, EAF hot-rolled sheet (Nucor EPD avg), SRMW",13,results/rule_a_breakeven.json:rows.21.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C013,measured,active,"Break-even minutes per kg, 10%, fabricated plate (AISC EPD), NYUP",92,results/rule_a_breakeven.json:rows.24.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C014,measured,active,"Break-even minutes per kg, 10%, fabricated plate (AISC EPD), RFCE",37,results/rule_a_breakeven.json:rows.26.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C015,measured,active,"Break-even minutes per kg, 10%, fabricated plate (AISC EPD), US",29,results/rule_a_breakeven.json:rows.27.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C016,measured,active,"Break-even minutes per kg, 10%, fabricated plate (AISC EPD), SRMW",18,results/rule_a_breakeven.json:rows.29.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C017,measured,active,"Break-even minutes per kg, 10%, BF-BOF hot-rolled coil (Cliffs Burns Harbor), NYUP",109,results/rule_a_breakeven.json:rows.32.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C018,measured,active,"Break-even minutes per kg, 10%, BF-BOF hot-rolled coil (Cliffs Burns Harbor), RFCE",44,results/rule_a_breakeven.json:rows.34.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C019,measured,active,"Break-even minutes per kg, 10%, BF-BOF hot-rolled coil (Cliffs Burns Harbor), US",34,results/rule_a_breakeven.json:rows.35.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C020,measured,active,"Break-even minutes per kg, 10%, BF-BOF hot-rolled coil (Cliffs Burns Harbor), SRMW",21,results/rule_a_breakeven.json:rows.37.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C021,measured,active,"Break-even minutes per kg, 10%, BF-BOF route average (worldsteel, crude), NYUP",142,results/rule_a_breakeven.json:rows.40.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C022,measured,active,"Break-even minutes per kg, 10%, BF-BOF route average (worldsteel, crude), RFCE",57,results/rule_a_breakeven.json:rows.42.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C023,measured,active,"Break-even minutes per kg, 10%, BF-BOF route average (worldsteel, crude), US",45,results/rule_a_breakeven.json:rows.43.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C024,measured,active,"Break-even minutes per kg, 10%, BF-BOF route average (worldsteel, crude), SRMW",28,results/rule_a_breakeven.json:rows.45.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C025,measured,active,"Break-even minutes per kg, 10%, secondary Al ingot (AA EPD), NYUP",28,results/rule_a_breakeven.json:rows.48.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C026,measured,active,"Break-even minutes per kg, 10%, secondary Al ingot (AA EPD), RFCE",11,results/rule_a_breakeven.json:rows.50.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C027,measured,active,"Break-even minutes per kg, 10%, secondary Al ingot (AA EPD), US",9,results/rule_a_breakeven.json:rows.51.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C028,measured,active,"Break-even minutes per kg, 10%, secondary Al ingot (AA EPD), SRMW",5,results/rule_a_breakeven.json:rows.53.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C029,measured,active,"Break-even minutes per kg, 10%, primary Al ingot (AA EPD), NYUP",454,results/rule_a_breakeven.json:rows.56.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C030,measured,active,"Break-even minutes per kg, 10%, primary Al ingot (AA EPD), RFCE",184,results/rule_a_breakeven.json:rows.58.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C031,measured,active,"Break-even minutes per kg, 10%, primary Al ingot (AA EPD), US",143,results/rule_a_breakeven.json:rows.59.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C032,measured,active,"Break-even minutes per kg, 10%, primary Al ingot (AA EPD), SRMW",88,results/rule_a_breakeven.json:rows.61.breakeven_min_per_kg_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C033,measured,active,"Steel break-even, lowest across table",5.9,results/rule_a_breakeven.json:steel_breakeven_10pct_min,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C034,measured,active,"Steel break-even, highest across table",141.9,results/rule_a_breakeven.json:steel_breakeven_10pct_max,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md; README.md
+C035,measured,active,EAF bar SRMW break-even,7.0,results/rule_a_breakeven.json:eaf_bar_srmw_10pct,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md; README.md
+C036,measured,active,"Route swap cut, pct",70%,results/rule_b_route_vs_grid.json:route_cut_pct,results/rule_b_route_vs_grid.json (6d20813df07fc067),FINDINGS.md
+C037,measured,active,"Grid swap cut, pct",3%,results/rule_b_route_vs_grid.json:grid_cut_pct,results/rule_b_route_vs_grid.json (6d20813df07fc067),FINDINGS.md
+C038,measured,active,Route to grid ratio,22.6 times,results/rule_b_route_vs_grid.json:route_to_grid_ratio,results/rule_b_route_vs_grid.json (6d20813df07fc067),FINDINGS.md; README.md
+C039,measured,active,"Utilization of nameplate, metered fleet",8.5%,results/rule_c_nameplate.json:utilization_of_nameplate,results/rule_c_nameplate.json (d6f0b1e11a255baf),FINDINGS.md
+C040,measured,active,"Machining share, measured power",10.4%,results/rule_c_nameplate.json:share_measured,results/rule_c_nameplate.json (d6f0b1e11a255baf),FINDINGS.md; README.md
+C041,measured,active,"Machining share, nameplate",57.7%,results/rule_c_nameplate.json:share_nameplate,results/rule_c_nameplate.json (d6f0b1e11a255baf),FINDINGS.md; README.md
+C042,identity,active,"Chip fraction, pump set",79%,results/rule_d_chips.json:parts.set.chip_fraction,results/rule_d_chips.json (50fed598d9abd33a),FINDINGS.md
+C043,identity,active,"Chip fraction, body",76%,results/rule_d_chips.json:parts.body.chip_fraction,results/rule_d_chips.json (50fed598d9abd33a),FINDINGS.md
+C044,identity,active,"Chip fraction, lid",86%,results/rule_d_chips.json:parts.lid.chip_fraction,results/rule_d_chips.json (50fed598d9abd33a),FINDINGS.md
+C045,measured,active,Pump set stock mass,2.398 kg,results/rule_d_chips.json:parts.set.stock_kg,results/rule_d_chips.json (50fed598d9abd33a),FINDINGS.md
+C046,measured,active,Pump set finished mass,0.513 kg,results/rule_d_chips.json:parts.set.finished_kg,results/rule_d_chips.json (50fed598d9abd33a),FINDINGS.md
+C047,cited,active,MISO July 2024 lowest hour,0.370,results/hourly_vs_annual.json:all_hours_min,results/hourly_vs_annual.json (5f3f83d030a77681),FINDINGS.md
+C048,cited,active,MISO July 2024 highest hour,0.551,results/hourly_vs_annual.json:all_hours_max,results/hourly_vs_annual.json (5f3f83d030a77681),FINDINGS.md
+C049,cited,active,MISO hour spread,49%,results/hourly_vs_annual.json:max_over_min_pct,results/hourly_vs_annual.json (5f3f83d030a77681),FINDINGS.md
+C050,cited,active,MISO weekday day shift mean,0.472,results/hourly_vs_annual.json:day_shift_weekday_mean,results/hourly_vs_annual.json (5f3f83d030a77681),FINDINGS.md
+C051,cited,active,MISO all hours mean,0.474,results/hourly_vs_annual.json:all_hours_mean,results/hourly_vs_annual.json (5f3f83d030a77681),FINDINGS.md
+C052,measured,active,"Fleet mean power, kW",1.135 kW,results/rule_a_breakeven.json:power_kw,results/rule_a_breakeven.json (f082acc9eae66c75),FINDINGS.md
+C053,cited,active,worldsteel 2025 steel/route/bf_bof,| 2.66 (,src/cradlecut/data/materials/worldsteel_2025.yaml:factors.0.kg_co2e_per_kg,src/cradlecut/data/materials/worldsteel_2025.yaml (af5eaa5d264756ff),docs/DATA-SOURCES.md
+C054,cited,active,worldsteel 2025 steel/route/dri_eaf,| 1.66 (,src/cradlecut/data/materials/worldsteel_2025.yaml:factors.1.kg_co2e_per_kg,src/cradlecut/data/materials/worldsteel_2025.yaml (af5eaa5d264756ff),docs/DATA-SOURCES.md
+C055,cited,active,worldsteel 2025 steel/route/scrap_eaf,| 0.71 (,src/cradlecut/data/materials/worldsteel_2025.yaml:factors.2.kg_co2e_per_kg,src/cradlecut/data/materials/worldsteel_2025.yaml (af5eaa5d264756ff),docs/DATA-SOURCES.md
+C056,cited,active,worldsteel 2025 steel/route/global_average,| 2.18 (,src/cradlecut/data/materials/worldsteel_2025.yaml:factors.3.kg_co2e_per_kg,src/cradlecut/data/materials/worldsteel_2025.yaml (af5eaa5d264756ff),docs/DATA-SOURCES.md
+C057,cited,active,EPD steel/epd/nucor-hot-rolled-sheet,| steel/epd/nucor-hot-rolled-sheet | 1.24 |,src/cradlecut/data/materials/us_steel_epds.yaml:factors.0.kg_co2e_per_kg,src/cradlecut/data/materials/us_steel_epds.yaml (298c5f1452cf7ca0),docs/DATA-SOURCES.md
+C058,cited,active,EPD steel/epd/nucor-hrs-berkeley,| steel/epd/nucor-hrs-berkeley | 1.58376 |,src/cradlecut/data/materials/us_steel_epds.yaml:factors.1.kg_co2e_per_kg,src/cradlecut/data/materials/us_steel_epds.yaml (298c5f1452cf7ca0),docs/DATA-SOURCES.md
+C059,cited,active,EPD steel/epd/nucor-hrs-gallatin,| steel/epd/nucor-hrs-gallatin | 1.20971 |,src/cradlecut/data/materials/us_steel_epds.yaml:factors.2.kg_co2e_per_kg,src/cradlecut/data/materials/us_steel_epds.yaml (298c5f1452cf7ca0),docs/DATA-SOURCES.md
+C060,cited,active,EPD steel/epd/nucor-hrs-arkansas,| steel/epd/nucor-hrs-arkansas | 1.29611 |,src/cradlecut/data/materials/us_steel_epds.yaml:factors.3.kg_co2e_per_kg,src/cradlecut/data/materials/us_steel_epds.yaml (298c5f1452cf7ca0),docs/DATA-SOURCES.md
+C061,cited,active,EPD steel/epd/nucor-hrs-indiana,| steel/epd/nucor-hrs-indiana | 1.06313 |,src/cradlecut/data/materials/us_steel_epds.yaml:factors.4.kg_co2e_per_kg,src/cradlecut/data/materials/us_steel_epds.yaml (298c5f1452cf7ca0),docs/DATA-SOURCES.md
+C062,cited,active,EPD steel/epd/nucor-hrs-decatur,| steel/epd/nucor-hrs-decatur | 1.02680 |,src/cradlecut/data/materials/us_steel_epds.yaml:factors.5.kg_co2e_per_kg,src/cradlecut/data/materials/us_steel_epds.yaml (298c5f1452cf7ca0),docs/DATA-SOURCES.md
+C063,cited,active,EPD steel/epd/nucor-frostproof-bar,| steel/epd/nucor-frostproof-bar | 0.678 |,src/cradlecut/data/materials/us_steel_epds.yaml:factors.6.kg_co2e_per_kg,src/cradlecut/data/materials/us_steel_epds.yaml (298c5f1452cf7ca0),docs/DATA-SOURCES.md
+C064,cited,active,EPD steel/epd/cliffs-burns-harbor-hrc,| steel/epd/cliffs-burns-harbor-hrc | 2.04 |,src/cradlecut/data/materials/us_steel_epds.yaml:factors.7.kg_co2e_per_kg,src/cradlecut/data/materials/us_steel_epds.yaml (298c5f1452cf7ca0),docs/DATA-SOURCES.md
+C065,cited,active,EPD steel/epd/cliffs-cleveland-works-hrc,| steel/epd/cliffs-cleveland-works-hrc | 2.25 |,src/cradlecut/data/materials/us_steel_epds.yaml:factors.8.kg_co2e_per_kg,src/cradlecut/data/materials/us_steel_epds.yaml (298c5f1452cf7ca0),docs/DATA-SOURCES.md
+C066,cited,active,EPD steel/epd/aisc-fabricated-plate,| steel/epd/aisc-fabricated-plate | 1.73 |,src/cradlecut/data/materials/us_steel_epds.yaml:factors.9.kg_co2e_per_kg,src/cradlecut/data/materials/us_steel_epds.yaml (298c5f1452cf7ca0),docs/DATA-SOURCES.md
+C067,cited,active,AA aluminum/epd/na-primary-ingot,| aluminum/epd/na-primary-ingot | 8.51 |,src/cradlecut/data/materials/na_aluminum_epds.yaml:factors.0.kg_co2e_per_kg,src/cradlecut/data/materials/na_aluminum_epds.yaml (bbf438fc16195b9a),docs/DATA-SOURCES.md
+C068,cited,active,AA aluminum/epd/na-secondary-ingot,| aluminum/epd/na-secondary-ingot | 0.526 |,src/cradlecut/data/materials/na_aluminum_epds.yaml:factors.1.kg_co2e_per_kg,src/cradlecut/data/materials/na_aluminum_epds.yaml (bbf438fc16195b9a),docs/DATA-SOURCES.md
+C069,measured,active,Base case material factor variance share,99%,results/rule_b_route_vs_grid.json:base_material_variance_share,results/rule_b_route_vs_grid.json (6d20813df07fc067),FINDINGS.md
+C070,measured,active,README example total,# BRK-100: 1.85 kg,scripts.readme_example:run,,README.md
+C071,measured,active,README P5,P95: 1.74 to,scripts.readme_example:run,,README.md
+C072,measured,active,README P95,to 2.04 kg CO2e (5000,scripts.readme_example:run,,README.md
+C073,measured,active,README material term,| material  | 1.627,scripts.readme_example:run,,README.md
+C074,measured,active,README mill term,| mill      | 0.1928,scripts.readme_example:run,,README.md
+C075,measured,active,README material share,87.8% |,scripts.readme_example:run,,README.md

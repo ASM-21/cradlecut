@@ -1,0 +1,17 @@
+# A flange cut from BF-BOF hot-rolled coil/plate. Only the mill is named; cradlecut finds
+# the mill's EPD. Shop in the RFC East eGRID subregion.
+part: FLG-200
+quantity: 40
+material:
+  material: steel
+  mill: "Cleveland-Cliffs Burns Harbor"
+  input_mass_kg: 6.0
+  finished_mass_kg: 3.9
+grid:
+  source: egrid
+  region: RFCE
+process:
+  - name: turn-and-mill
+    model: power_time
+    power_kw: 1.6
+    cycle_time_min: 25

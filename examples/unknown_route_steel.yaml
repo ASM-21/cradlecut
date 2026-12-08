@@ -1,0 +1,16 @@
+# Nothing known about the steel but the mill name, which is in the mill registry as EAF.
+part: SHAFT-7
+material:
+  material: steel
+  mill: "Nucor Steel Marion"
+  input_mass_kg: 3.0
+  finished_mass_kg: 2.1
+grid:
+  source: egrid
+  region: RFCW
+process:
+  - name: lathe
+    model: nameplate
+    nameplate_kw: 15
+    utilization: 0.085
+    cycle_time_min: 12

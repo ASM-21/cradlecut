@@ -1,0 +1,6 @@
+cradlecut
+Copyright 2026 Andrew Morrissey
+
+Bundled data: EPA eGRID2023 (US government work); Open Grid Emissions v0.8.0 MISO sample,
+Singularity Energy, CC BY 4.0; emission factors quoted from the EPDs and reports listed in
+docs/DATA-SOURCES.md.

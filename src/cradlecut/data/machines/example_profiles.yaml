@@ -1,0 +1,13 @@
+# Machine power profiles. A profile is a starting point; your own meter beats it.
+# Fit your own with `cradlecut fit runs.csv` (idle power and specific cutting energy).
+pack: example-machine-profiles
+checked_on: 2026-12-06
+machines:
+  - id: vmc-3axis-metered-example
+    title: "3-axis vertical machining centers, metered fleet average (author's thesis case study, one university lab)"
+    mean_power_kw: 1.135
+    idle_power_kw: 0.464
+    idle_power_window_kw: [0.425, 0.471]
+    utilization_of_nameplate: 0.085
+    range: {kind: assumed, low_pct: 30, high_pct: 30, note: "measured on one fleet; another machine can differ a lot. Meter yours."}
+    source: "Author's metered runs (forward-kWh register), Al6061 pump housing case study, July 2024"

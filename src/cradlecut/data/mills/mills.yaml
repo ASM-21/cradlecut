@@ -1,0 +1,12 @@
+# Mill name -> steelmaking route. Only mills whose route was read in a document the mill
+# published are listed. A match sets the route; it never invents a product factor.
+version: 2026-12-06
+mills:
+  - match: "\\bnucor\\b"
+    route: scrap_eaf
+    evidence: "Nucor hot-rolled sheet EPD (ASTM EPD 449): electric arc furnace steelmaking, 59.4% recycled content"
+    source_url: https://www.astm.org/v3/assets/blt5eb0a2cb04534832/blte2d18f0ec52ae9d4/697b2235d69bf299e28a4a26/921.Nucor_EPD_Hot_Rolled_Sheet_sv3.00.pdf
+  - match: "burns\\s*harbor|cleveland\\s*works"
+    route: bf_bof
+    evidence: "Cleveland-Cliffs steel coil EPD (SCS-EPD-10189): integrated blast furnace and basic oxygen furnace mills"
+    source_url: https://www.clevelandcliffs.com/_assets/_42506f9617fb1a0582b29f62ce3093e5/clevelandcliffs/db/1184/11775/description/Cleveland-Cliffs_Steel_Coil_EPD_071326.pdf

@@ -1,0 +1,8 @@
+{
+  "question": "If you price machining at nameplate power, how wrong is the machining share for an EAF bar part on an RFC West grid (2 kg blank, 20 min)?",
+  "utilization_of_nameplate": 0.085,
+  "nameplate_overstatement_factor": 11.76470588235294,
+  "share_measured": 0.10389238342525915,
+  "share_nameplate": 0.5769826733338926,
+  "author_measured_nameplate_error_pct": 1080.19
+}

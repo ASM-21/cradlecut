@@ -1,0 +1,36 @@
+# The Aluminum Association industry-average EPDs, North America, cradle to gate (A1-A3).
+# Ingot only: extrusion, rolling or casting into a semi-finished product is NOT included.
+pack: na-aluminum-epds
+title: "Aluminum Association industry-average ingot EPDs (North America)"
+checked_on: 2026-12-06
+boundary: ingot_a1_a3
+quality: industry_average_epd
+factors:
+  - id: aluminum/epd/na-primary-ingot
+    material: aluminum
+    route: primary
+    product_form: ingot
+    kg_co2e_per_kg: 8.51
+    range: {kind: assumed, low_pct: 15, high_pct: 15, note: "North American average; smelter power mix varies"}
+    declared: "Primary aluminum ingot, average of North American production"
+    gwp_method: IPCC AR5
+    source_title: "The Aluminum Association, EPD Primary Aluminum Ingot, UL Environment 4790545973.102.1"
+    source_url: https://www.aluminum.org/sites/default/files/2022-10/102.1_EPD_AA_Primary_Ingot.pdf
+    locator: "Table 5, p. 9"
+    issued: 2022-09-27
+    valid_years: 5
+    verified: fulltext
+  - id: aluminum/epd/na-secondary-ingot
+    material: aluminum
+    route: secondary
+    product_form: ingot
+    kg_co2e_per_kg: 0.526
+    range: {kind: assumed, low_pct: 15, high_pct: 15, note: "North American average"}
+    declared: "Secondary aluminum ingot from scrap, US and Canada average; net-scrap approach"
+    gwp_method: IPCC AR5
+    source_title: "The Aluminum Association, EPD Secondary Aluminum Ingot, UL Environment 4790545973.101.1"
+    source_url: https://www.aluminum.org/sites/default/files/2022-10/101.1_EPD_AA_Secondary_Ingot.pdf
+    locator: "Table 5, p. 9"
+    issued: 2022-09-27
+    valid_years: 5
+    verified: fulltext

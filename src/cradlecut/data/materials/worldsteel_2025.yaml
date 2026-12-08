@@ -1,0 +1,40 @@
+# worldsteel, Sustainability Indicators 2025 report, data year 2024.
+# Global route averages for crude steel cast. Not product-specific: the boundary stops at
+# crude steel, so rolling, finishing and shaping are NOT included. Use a product EPD when
+# one fits; these values are the fallback when only the route is known.
+pack: worldsteel-2025
+title: "worldsteel Sustainability Indicators 2025, GHG emission intensity in 2024"
+source_url: https://worldsteel.org/wp-content/uploads/Sustainability-Indicators-2025.pdf
+locator: "p. 5, table 'GHG emission intensity in 2024'"
+checked_on: 2026-12-06
+reference_year: 2024
+geography: GLOBAL
+boundary: crude_steel
+scope_note: >-
+  'Expanded' values cover CO2, CH4 and N2O plus upstream mining; 'original' is CO2 only.
+  cradlecut uses the expanded column as the factor and reports the CO2-only value alongside.
+quality: route_average_crude_steel
+# Range rule (assumed, documented in docs/METHOD.md): a global route average says nothing
+# about one mill, so the triangular range runs from the CO2-only value (low) to +25% (high).
+uncertainty: {kind: assumed, low: original, high_pct: 25}
+factors:
+  - id: steel/route/bf_bof
+    material: steel
+    route: bf_bof
+    kg_co2e_per_kg: 2.66
+    co2_only_kg_per_kg: 2.34
+  - id: steel/route/dri_eaf
+    material: steel
+    route: dri_eaf
+    kg_co2e_per_kg: 1.66
+    co2_only_kg_per_kg: 1.47
+  - id: steel/route/scrap_eaf
+    material: steel
+    route: scrap_eaf
+    kg_co2e_per_kg: 0.71
+    co2_only_kg_per_kg: 0.69
+  - id: steel/route/global_average
+    material: steel
+    route: unknown
+    kg_co2e_per_kg: 2.18
+    co2_only_kg_per_kg: 1.92
