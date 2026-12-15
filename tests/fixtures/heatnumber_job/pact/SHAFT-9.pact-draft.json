@@ -1,0 +1,43 @@
+{
+  "id": "5b0f0a7e-0c43-5b4b-9a57-9d0d6f1c2a11",
+  "specVersion": "3.0.3",
+  "created": "2026-12-14T00:00:00Z",
+  "status": "Active",
+  "companyName": "Synthetic Test Shop",
+  "companyIds": ["urn:uuid:00000000-0000-4000-8000-000000000000"],
+  "productDescription": "Steel input for part SHAFT-9: grade 316L, heat S77001",
+  "productIds": ["urn:heatnumber:heat:000000000000:S77001"],
+  "productNameCompany": "316L heat S77001",
+  "comment": "Synthetic fixture in the shape heatnumber writes from a job run. Not a real certificate.",
+  "pcf": {
+    "declaredUnitOfMeasurement": "kilogram",
+    "declaredUnitAmount": "1",
+    "productMassPerDeclaredUnit": "1",
+    "pcfExcludingBiogenicUptake": "1.43",
+    "pcfIncludingBiogenicUptake": "1.43",
+    "fossilGhgEmissions": "1.43",
+    "exemptedEmissionsPercent": "0",
+    "primaryDataShare": "0",
+    "geographyCountry": "US"
+  },
+  "extensions": [{
+    "specVersion": "0.1.0",
+    "dataSchema": "https://heatnumber.example/schemas/pact-extension/steel-input/0.1.0.json",
+    "data": {
+      "partNumber": "SHAFT-9",
+      "steelInputMassKg": "4.2",
+      "steelInputFootprintKgCO2e": "6.006",
+      "quantityKind": "estimate",
+      "boundary": "steel input only",
+      "factor": {"id": "usitc5584_hot_worked_long_average", "tier": "usitc_average",
+                 "kgCO2ePerKg": "1.43", "sourceTitle": "synthetic test factor", "sourceUrl": "",
+                 "sourceLocator": "", "checkedOn": "2026-12-01", "referenceYear": 2022,
+                 "origin": "synthetic"},
+      "dataOrigin": "synthetic",
+      "qualityFlag": "us_industry_average_2022",
+      "provisional": true,
+      "certificate": {"file": "synthetic_316.pdf", "sha256": "0000000000000000000000000000000000000000000000000000000000000000"},
+      "gaps": ["fossilCarbonContent: carbon wt% was not read and accepted on the certificate"]
+    }
+  }]
+}

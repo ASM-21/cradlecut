@@ -9,6 +9,20 @@ What is missing or weaker than it looks, and what would close it.
   from that workbook: 0 mismatches. A local diff against the xlsx would close this fully.
   Rev1 values match a public copy of the subregion table; EPA no longer links the rev1 files
   (verified level: index), and rev2 is the default.
+- **Stainless figures read through text extraction only.** The world stainless report could
+  not be downloaded from the build environment. Two separate text extractions of the
+  published PDF gave the same Table 2, and the totals equal the sum of their scope figures, so
+  the values are marked verified at index, not fulltext. Reading the PDF itself would close
+  this. The report gives no GWP set, no grade-family split and no product form, and its
+  scope 3 values are scenarios by scrap share rather than a measured average.
+- **No stainless mill EPDs yet.** North American Stainless, Outokumpu and Acerinox publish
+  EPDs; each would add a mill rung for stainless the way the Nucor and Cliffs EPDs do for
+  carbon steel.
+- **heatnumber does not recognize stainless.** It picks carbon-steel factors for every heat,
+  so a 316L certificate gets a carbon-steel number. cradlecut sets that factor aside when the
+  grade reads as stainless; heatnumber itself would need the same check.
+- **PACT export claims no standard and no GWP set by default.** Those are the shop's to state
+  in the `declaration` block once checked.
 - **No literature default for specific cutting energy (k).** A search found no table of k
   that fits arbitrary machines. cradlecut asks users to fit their own runs instead.
 - **Route averages are crude steel.** Rolling and finishing are outside worldsteel's values,

@@ -1,0 +1,32 @@
+{
+  "id": "00000000-0000-5000-8000-000000000000",
+  "specVersion": "3.0.3",
+  "status": "Active",
+  "pcf": {
+    "declaredUnitOfMeasurement": "kilogram",
+    "geographyCountry": "US"
+  },
+  "extensions": [
+    {
+      "specVersion": "0.1.0",
+      "data": {
+        "partNumber": "BRK-100",
+        "steelInputMassKg": "2.4",
+        "steelInputFootprintKgCO2e": "3.432",
+        "factor": {
+          "id": "usitc5584_hot_worked_long_average",
+          "tier": "usitc_average",
+          "kgCO2ePerKg": "1.43",
+          "sourceTitle": "synthetic test factor",
+          "sourceUrl": ""
+        },
+        "qualityFlag": "us_industry_average_2022",
+        "provisional": false,
+        "certificate": {
+          "file": "synthetic_mtr.pdf",
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      }
+    }
+  ]
+}

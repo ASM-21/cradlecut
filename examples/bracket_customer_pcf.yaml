@@ -1,0 +1,22 @@
+# The EAF bar bracket again, with the facts a customer's PACT request needs that cradlecut
+# cannot know by itself. Fill these in only after you have checked them:
+#   cradlecut estimate examples/bracket_customer_pcf.yaml --format pact \
+#     --company "Your Shop" --company-id urn:uuid:... --out BRK-100.pact.json
+part: BRK-100
+quantity: 250
+material:
+  material: steel
+  factor: steel/epd/nucor-frostproof-bar
+  input_mass_kg: 2.4
+  finished_mass_kg: 1.1
+grid: {source: egrid, region: SRMW}
+process:
+  - {name: mill, model: power_time, machine: vmc-3axis-metered-example, cycle_time_min: 18}
+  - {name: drill-tap, model: power_time, power_kw: 0.9, cycle_time_min: 4}
+declaration:
+  reference_period: {start: 2026-01-01, end: 2026-12-31}
+  # Example values to show the shape. Replace each with what you have checked.
+  fossil_carbon_content_kg: 0.0020      # about 0.18% C (1018 is 0.15 to 0.20%) x 1.1 kg
+  ipcc_characterization_factors: [AR5]
+  cross_sectoral_standards: [GHGP-Product]
+  exempted_emissions_percent: 5

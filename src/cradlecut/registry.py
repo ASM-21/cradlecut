@@ -146,7 +146,8 @@ class Registry:
             product_form=f.get("product_form"), mill_match=f.get("mill_match"),
             extra={k: v for k, v in f.items() if k in ("declared", "gwp_method", "issued",
                                                        "valid_years", "note",
-                                                       "co2_only_kg_per_kg")})
+                                                       "co2_only_kg_per_kg",
+                                                       "scrap_share")})
 
     # -- adding pieces -------------------------------------------------------------------
     def add_material(self, factor: MaterialFactor) -> None:

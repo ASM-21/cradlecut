@@ -17,14 +17,17 @@ def to_csv(results: list[Result]) -> str:
     buf = io.StringIO()
     w = csv.writer(buf)
     w.writerow(["part", "quantity", "kg_co2e_per_part", "p5", "p50", "p95", "material_share",
-                "process_share", "material_tier", "material_factor_kg_per_kg", "top_driver"])
+                "process_share", "material_tier", "material_factor_kg_per_kg", "top_driver",
+                "order_kg_co2e", "flagged_default"])
     for r in results:
         mat = r.contributions[0]
         top = next(iter(r.variance_shares), "")
         w.writerow([r.part, r.quantity, f"{r.kg_co2e:.4f}", f"{r.p5:.4f}", f"{r.p50:.4f}",
                     f"{r.p95:.4f}", f"{1 - r.metrics['process_share']:.4f}",
                     f"{r.metrics['process_share']:.4f}", mat.provenance.get("tier"),
-                    f"{mat.inputs['kg_co2e_per_kg'].mode:.4f}", top])
+                    f"{mat.inputs['kg_co2e_per_kg'].mode:.4f}", top,
+                    f"{r.kg_co2e * r.quantity:.4f}",
+                    int(any(w.startswith("FLAGGED DEFAULT") for w in r.warnings))])
     return buf.getvalue()
 
 
@@ -61,4 +64,49 @@ def to_markdown(r: Result) -> str:
     if r.warnings:
         lines += ["", "Warnings:", ""] + [f"- {w}" for w in r.warnings]
     lines += ["", f"Boundary: {r.boundary}", ""]
+    return "\n".join(lines)
+
+
+def driver_label(key: str) -> str:
+    """Plain words for a variance-share key."""
+    if key == "material.factor":
+        return "stock factor"
+    if key == "material.mass_kg":
+        return "stock mass"
+    if key.endswith(".energy_kwh"):
+        return f"{key[:-len('.energy_kwh')]} energy"
+    return key
+
+
+def jobs_markdown(results: list[Result], title: str = "Job list") -> str:
+    """One table for a whole job list: per part and per order, the weakest inputs first."""
+    lines = [f"# {title}: {len(results)} parts", "",
+             "| Part | Qty | kg CO2e per part (P5 to P95) | Order kg CO2e | Machining | "
+             "Stock factor | Improve first |",
+             "|---|---:|---|---:|---:|---|---|"]
+    total = lo = hi = 0.0
+    for r in results:
+        mat = r.contributions[0]
+        f = mat.inputs["kg_co2e_per_kg"]
+        top = driver_label(next(iter(r.variance_shares), ""))
+        flag = " (flagged default)" if any(w.startswith("FLAGGED DEFAULT")
+                                           for w in r.warnings) else ""
+        lines.append(f"| {r.part} | {r.quantity} | {r.kg_co2e:.3g} ({r.p5:.3g} to {r.p95:.3g}) "
+                     f"| {r.kg_co2e * r.quantity:,.1f} | {r.metrics['process_share']:.0%} | "
+                     f"{f.mode:.3g} kg/kg, {mat.provenance.get('tier')}{flag} | {top} |")
+        total += r.kg_co2e * r.quantity
+        lo += r.p5 * r.quantity
+        hi += r.p95 * r.quantity
+    lines += ["", f"All orders: {total:,.1f} kg CO2e (sum of each order's P5 to P95: "
+                  f"{lo:,.1f} to {hi:,.1f}; the true range of the sum is narrower)."]
+    weak = [r.part for r in results if any(w.startswith("FLAGGED DEFAULT") for w in r.warnings)]
+    if weak:
+        lines += ["", "Flagged defaults (name the mill, route or scrap share to tighten these): "
+                  + ", ".join(weak) + "."]
+    warn = [(r.part, w) for r in results for w in r.warnings
+            if not w.startswith("FLAGGED DEFAULT")]
+    if warn:
+        lines += ["", "Warnings:", ""] + [f"- {p}: {w}" for p, w in warn]
+    lines += ["", "Boundary: cradle to gate of each part (stock as bought plus the electricity "
+                  "of the listed operations). Screening estimate, not a verified PCF.", ""]
     return "\n".join(lines)

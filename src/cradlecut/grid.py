@@ -28,8 +28,10 @@ class Constant:
         v = float(spec["kg_co2e_per_kwh"])
         r = Range.from_spec(v, spec.get("range"),
                             Range.pct(v, 10, 10, "assumed", "constant rate; +/-10% assumed"))
-        prov = {"source": "constant", "source_title": spec.get("source", "user supplied")}
-        return r, prov, [] if spec.get("source") else ["grid rate has no source named"]
+        # `source` selects this grid source, so the rate's own citation is `source_title`.
+        title = spec.get("source_title")
+        prov = {"source": "constant", "source_title": title or "user supplied"}
+        return r, prov, [] if title else ["grid rate has no source named (set source_title)"]
 
 
 class Egrid:

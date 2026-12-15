@@ -1,0 +1,26 @@
+# Changelog
+
+## 0.2.0 (unreleased)
+
+- `cradlecut jobs`: estimate a whole job list from a router-style CSV, one row per
+  operation. Per-part and per-order totals, flagged defaults listed, CSV, JSON, Markdown or
+  PACT out. `cradlecut jobs --template` prints an example.
+- Stainless steel: world stainless association cradle-to-gate figures by scrap share (2024
+  report, production year 2022), interpolated for a given `scrap_share`, flagged default with
+  the full range when it is unknown. A steel part whose grade reads as stainless moves to
+  these figures, and a carbon-steel factor from heatnumber is set aside for it.
+- `--format pact`: a PACT 3.0.3 ProductFootprint per finished piece, with a `declaration`
+  block for the facts only the shop can state, gaps listed and a format check. Extension
+  schema in docs/.
+- heatnumber hook: reads a job's output folder (`out/` or `out/pact/`, file names
+  `<part>.pact.json` and `.pact-draft.json`) and packets with several PO lines, one part file
+  each (`--out-dir`). Carries the grade, and warns on values awaiting review, provisional
+  certificates and draft PACT files.
+- Constant grid rates are cited with `source_title`. Before, `source` both picked the grid
+  source and was read as its citation, so a constant rate never warned that it had none.
+- New CSV columns `order_kg_co2e` and `flagged_default` (appended at the end).
+- Material names accept aliases: stainless steel, carbon steel, alloy steel, aluminium.
+
+## 0.1.0 (2026-12-08)
+
+First release.

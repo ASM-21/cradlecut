@@ -1,10 +1,15 @@
 """Read heatnumber output and build a cradlecut material block.
 
 heatnumber reads a mill test certificate and picks a steel factor for the heat. It writes:
-  certificate.json   the extracted certificate (fields: mill_name, melt_country, grade, ...)
-  pact-*.json        a PACT v3 ProductFootprint with a 'steel input' extension holding the
-                     factor, its tier and source, and the part's steel input mass
-  a package .zip     holding both
+  certificate.json        the extracted certificate (fields: mill_name, melt_country, grade)
+  pact-<PO>-<line>.json   a PACT v3 ProductFootprint with a 'steel input' extension holding
+                          the factor, its tier and source, and the part's steel input mass
+                          (certificate packet zip from the web app)
+  <part>.pact.json        the same, from a job run (`out/pact/`); `.pact-draft.json` when
+                          PACT-required properties are still missing
+  a packet .zip           certificate.json plus one PACT file per PO line
+
+``load`` returns the first part found; ``load_all`` returns every part in a zip or folder.
 
 Only the JSON is read; heatnumber does not need to be installed. heatnumber's own boundary
 stops at the steel. cradlecut adds the machining energy on top.
@@ -13,6 +18,7 @@ stops at the steel. cradlecut adds the machining energy on top.
 from __future__ import annotations
 
 import json
+import re
 import zipfile
 from pathlib import Path
 
@@ -34,6 +40,19 @@ def _field(cert: dict, name: str):
     return f
 
 
+def _needs_review(cert: dict, name: str) -> bool:
+    f = (cert.get("fields") or {}).get(name)
+    return isinstance(f, dict) and f.get("review_status") == "needs_review"
+
+
+def is_pact_name(name: str) -> bool:
+    """heatnumber PACT file names: pact-PO-line.json (packet), part.pact.json and
+    part.pact-draft.json (job run)."""
+    n = Path(name).name
+    return n.endswith(".json") and (n.startswith("pact") or ".pact." in n
+                                    or n.endswith(".pact-draft.json"))
+
+
 def from_certificate(cert: dict) -> dict:
     """Material block from a heatnumber certificate.json. The mill sets the route through
     cradlecut's mill registry; no factor is taken from the certificate itself."""
@@ -42,9 +61,17 @@ def from_certificate(cert: dict) -> dict:
     loc = _field(cert, "mill_location")
     if mill:
         block["mill"] = f"{mill} {loc}".strip() if loc else str(mill)
+    grade = _field(cert, "grade")
+    if grade:
+        block["grade"] = str(grade)
     meta = {k: _field(cert, k) for k in ("heat_number", "grade", "melt_country")}
     meta["certificate_file"] = cert.get("file")
     block["_heatnumber"] = {k: v for k, v in meta.items() if v}
+    waiting = [k for k in ("mill_name", "mill_location", "grade") if _needs_review(cert, k)]
+    if waiting:
+        block["_heatnumber"]["warnings"] = [
+            f"heatnumber: {', '.join(waiting)} still await review on the certificate; the "
+            "mill and grade set the steel factor, so review them before quoting this number"]
     return block
 
 
@@ -75,39 +102,71 @@ def from_pact(doc: dict) -> dict:
                         "certificate": d.get("certificate", {}),
                         "melt_country": doc.get("pcf", {}).get("geographyCountry")},
     }
+    m = re.search(r"grade (.+?), heat ", str(doc.get("productDescription", "")))
+    if m and m.group(1) != "unknown":
+        block["grade"] = m.group(1)
+    warns = []
+    if d.get("provisional"):
+        warns.append("heatnumber: the certificate behind this factor is PROVISIONAL (fields "
+                     "await review)")
+    if d.get("gaps"):
+        warns.append("heatnumber: this PACT file is a draft; " + "; ".join(map(str, d["gaps"])))
+    if warns:
+        block["_heatnumber"]["warnings"] = warns
     return {"part": d.get("partNumber"), "material": block}
 
 
 def load(path: str | Path) -> dict:
     """Return {'part': ..., 'material': {...}} from a certificate.json, a PACT json or a
-    heatnumber package zip."""
+    heatnumber packet zip (the first PO line when the packet holds several)."""
+    return load_all(path)[0]
+
+
+def load_all(path: str | Path) -> list[dict]:
+    """Every part in a certificate.json, a PACT json, a packet zip (one per PO line) or a
+    folder of heatnumber output (a job's out/ or out/pact/)."""
     p = Path(path)
+    if p.is_dir():
+        files = sorted(f for f in p.rglob("*.json") if is_pact_name(f.name))
+        cert = next(iter(sorted(p.rglob("certificate.json"))), None)
+        docs = [json.loads(f.read_text(encoding="utf-8")) for f in files]
+        cdoc = json.loads(cert.read_text(encoding="utf-8")) if cert else None
+        return _combine(docs, cdoc, p)
     if p.suffix == ".zip":
         with zipfile.ZipFile(p) as z:
-            names = z.namelist()
-            pact = next((n for n in names if Path(n).name.startswith("pact")
-                         and n.endswith(".json")), None)
-            cert = next((n for n in names if Path(n).name == "certificate.json"), None)
-            out: dict = {}
-            if pact:
-                out = from_pact(json.loads(z.read(pact)))
-            if cert:
-                c = from_certificate(json.loads(z.read(cert)))
-                if out:
-                    out["material"]["mill"] = c.get("mill")
-                    out["material"]["_heatnumber"].update(c["_heatnumber"])
-                    _prefer_route_over_default(out["material"])
-                else:
-                    out = {"part": None, "material": c}
-            if not out:
-                raise ValueError(f"{p} holds no certificate.json or pact*.json")
-            return out
+            names = sorted(z.namelist())
+            docs = [json.loads(z.read(n)) for n in names if is_pact_name(n)]
+            cn = next((n for n in names if Path(n).name == "certificate.json"), None)
+            cdoc = json.loads(z.read(cn)) if cn else None
+        return _combine(docs, cdoc, p)
     doc = json.loads(p.read_text(encoding="utf-8"))
     if "extensions" in doc and "pcf" in doc:
-        return from_pact(doc)
+        return [from_pact(doc)]
     if "fields" in doc:
-        return {"part": None, "material": from_certificate(doc)}
+        return [{"part": None, "material": from_certificate(doc)}]
     raise ValueError(f"{p} is neither a heatnumber certificate.json nor a PACT export")
+
+
+def _combine(pacts: list[dict], cert: dict | None, origin: Path) -> list[dict]:
+    out = [from_pact(d) for d in pacts]
+    if cert is not None:
+        c = from_certificate(cert)
+        for got in out:
+            m = got["material"]
+            m["mill"] = c.get("mill")
+            if c.get("grade") and not m.get("grade"):
+                m["grade"] = c["grade"]
+            hn = m["_heatnumber"]
+            w = hn.get("warnings", []) + c["_heatnumber"].get("warnings", [])
+            hn.update(c["_heatnumber"])
+            if w:
+                hn["warnings"] = list(dict.fromkeys(w))
+            _prefer_route_over_default(m)
+        if not out:
+            out = [{"part": None, "material": c}]
+    if not out:
+        raise ValueError(f"{origin} holds no certificate.json or heatnumber PACT file")
+    return out
 
 
 def _prefer_route_over_default(block: dict) -> None:
