@@ -1,0 +1,44 @@
+# world stainless association, Stainless Steel CO2 Emission Report, September 2024.
+# Table 2, "CO2 Intensity data; Production year 2022": cradle-to-gate CO2 per tonne of
+# stainless steel, as scope 1 (0.41) + scope 2 (0.39) + scope 3 for four scrap shares.
+# Scope 3 (ferroalloys such as FeNi and FeCr) is most of the total, so the scrap share of the
+# melt moves the answer far more than the mill's own fuel and power.
+# Limits: the report gives no figure by grade family or product form, does not say which
+# IPCC GWP set it uses, and labels the values CO2. They are industry scenarios, not one mill.
+pack: worldstainless-2024
+title: "world stainless association, Stainless Steel CO2 Emission Report (September 2024)"
+source_url: https://worldstainless.org/wp-content/uploads/2025/02/worldstainless_CO2_Emissions_Report.pdf
+locator: "Table 2, p. 9; scope 1 and 2 averages p. 7"
+checked_on: 2026-12-15
+reference_year: 2022
+geography: GLOBAL
+boundary: cradle_to_gate_stainless
+quality: industry_scenario_by_scrap_share
+# verified: index means the values were read through a text extraction of the published
+# PDF (twice, consistent), not from a local copy; see docs/DATA-GAPS.md.
+verified: index
+factors:
+  - id: stainless/scrap/85pct
+    material: stainless
+    route: scrap_85
+    scrap_share: 0.85
+    kg_co2e_per_kg: 1.95
+    range: {kind: assumed, low_pct: 15, high_pct: 15, note: "industry scenario; one mill can differ"}
+  - id: stainless/scrap/75pct
+    material: stainless
+    route: scrap_75
+    scrap_share: 0.75
+    kg_co2e_per_kg: 2.45
+    range: {kind: assumed, low_pct: 15, high_pct: 15, note: "industry scenario; one mill can differ"}
+  - id: stainless/scrap/50pct
+    material: stainless
+    route: scrap_50
+    scrap_share: 0.50
+    kg_co2e_per_kg: 3.70
+    range: {kind: assumed, low_pct: 15, high_pct: 15, note: "industry scenario; one mill can differ"}
+  - id: stainless/scrap/30pct
+    material: stainless
+    route: scrap_30
+    scrap_share: 0.30
+    kg_co2e_per_kg: 6.80
+    range: {kind: assumed, low_pct: 15, high_pct: 15, note: "industry scenario; nickel pig iron heavy"}

@@ -20,6 +20,8 @@ cradlecut estimate examples/bracket_eaf_bar.yaml
 cradlecut factors           # material factors and their ranges
 cradlecut grid              # eGRID2023 subregions (rev2 default, --release rev1)
 cradlecut fit examples/runs.csv          # idle power and cutting energy from your meter
+cradlecut jobs --template > jobs.csv     # your job list, one row per operation
+cradlecut jobs jobs.csv                  # every part and order on it, weakest inputs flagged
 cradlecut study             # the rules-of-thumb study in FINDINGS.md
 ```
 
@@ -49,7 +51,10 @@ r.kg_co2e, r.p5, r.p95, r.variance_shares
 
 - **Material, by the best data you have.** Your own factor, then a mill EPD found from the mill
   name, then heatnumber's factor for the heat, then the worldsteel route average, then a
-  flagged conservative default. The result names the rung it used and why.
+  flagged conservative default. The result names the rung it used and why. Steel, stainless
+  and aluminum. Stainless uses the world stainless association figures by scrap share, and a
+  steel part whose grade reads as stainless (304, 316L, 17-4 PH, 2205 ...) is moved to them
+  so a carbon-steel factor never prices a stainless part.
 - **Machine energy, four tiers.** Metered kWh; power x time; idle + cutting (E = P0 t + k V)
   fitted to your own runs with `cradlecut fit`; nameplate x utilization as a last resort.
 - **Grid carbon.** eGRID2023 subregion rates (rev2, rev1 kept), non-baseload as an upper
@@ -60,9 +65,19 @@ r.kg_co2e, r.p5, r.p95, r.variance_shares
 - **Plug in your own data.** Drop a YAML pack (`--pack my_mill.yaml` or `CRADLECUT_PACKS`) or
   ship a plugin on the `cradlecut.plugins` entry point that adds factors, grid sources or
   energy models. See docs/PLUGINS.md.
-- **heatnumber hook.** `cradlecut from-heatnumber cert.json|pact.json|package.zip
-  --template part.yaml` takes the mill, route and steel factor from a mill test certificate
-  read by heatnumber and adds the machining on top.
+- **Your whole job list.** `cradlecut jobs jobs.csv` reads a router-style CSV (one row per
+  operation; rows with the same part number are one part), estimates every part and order,
+  and lists the parts on flagged defaults first in line to fix. CSV, JSON or Markdown out.
+- **A file your customer can take.** `--format pact` writes a PACT 3.0.3 ProductFootprint per
+  piece, with the range and sources in an extension. Facts only you can state (reference
+  period, GWP set, standard claimed, exempted share, carbon content) go in the part file's
+  `declaration` block; until they are there the file is marked DRAFT and the gaps are listed.
+  See examples/bracket_customer_pcf.yaml.
+- **heatnumber hook.** `cradlecut from-heatnumber cert.json|pact.json|packet.zip|out/
+  --template part.yaml --out-dir parts/` takes the mill, grade, route and steel factor from
+  each certificate heatnumber read, one part file per PO line, and adds the machining on top.
+  Values heatnumber still has waiting for review, or a provisional or draft PACT file, carry
+  through as warnings.
 
 ## What the study found
 
@@ -70,6 +85,16 @@ See FINDINGS.md. In short: on EAF bar in SERC Midwest, machining passes 10% of t
 footprint after 7.0 machine minutes per kg of stock; on BF-BOF steel in upstate NY it takes
 141.9. Swapping the mill route moves a steel part 22.6 times more than swapping the grid.
 Pricing machining at nameplate turns a 10.4% machining share into 57.7%.
+
+## For a machine shop
+
+1. `cradlecut jobs --template > jobs.csv`, then fill in your parts: stock mass, mill or
+   route (or heatnumber output), and each operation's cycle time with metered kWh or measured
+   power. Set `--region` to your eGRID subregion.
+2. `cradlecut jobs jobs.csv`. Parts on a flagged default come first in line to improve: name
+   the mill, or run the certificate through heatnumber.
+3. When a customer asks for a PCF, fill in the `declaration` block for that part and send
+   `cradlecut estimate part.yaml --format pact --company "..." --company-id urn:...`.
 
 ## Boundary
 

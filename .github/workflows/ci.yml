@@ -19,5 +19,8 @@ jobs:
           cradlecut estimate examples/bracket_eaf_bar.yaml
           cradlecut factors
           cradlecut grid --release rev1 > /dev/null
+          cradlecut jobs --template > /tmp/jobs.csv
+          cradlecut jobs /tmp/jobs.csv --samples 200
+          cradlecut estimate examples/bracket_customer_pcf.yaml --format pact --company "Example Shop" --company-id urn:example:shop > /dev/null
       - name: no em dashes
         run: "! grep -rn $'—' --include='*.md' --include='*.py' --include='*.yaml' ."

@@ -5,7 +5,7 @@
     print(r.kg_co2e, r.p5, r.p95)
 """
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 from .estimate import BOUNDARY, estimate, load_part  # noqa: E402
 from .model import Contribution, Range, Result  # noqa: E402

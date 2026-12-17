@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/ASM-21/cradlecut/main/docs/pact-extension-machined-part-0.1.0.schema.json",
+  "title": "cradlecut machined-part extension to a PACT ProductFootprint, 0.1.0",
+  "description": "Breakdown, range and sources behind a cradlecut per-piece footprint. Decimal values are strings, as in PACT.",
+  "type": "object",
+  "required": ["partNumber", "perPartKgCO2e", "terms", "material", "gaps", "tool"],
+  "properties": {
+    "partNumber": {"type": "string"},
+    "orderQuantity": {"type": "integer", "minimum": 1},
+    "perPartKgCO2e": {
+      "type": "object",
+      "required": ["point", "p5", "p50", "p95"],
+      "properties": {
+        "point": {"type": "string"}, "p5": {"type": "string"},
+        "p50": {"type": "string"}, "p95": {"type": "string"}
+      }
+    },
+    "terms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "stage", "kgCO2e", "share"],
+        "properties": {
+          "name": {"type": "string"},
+          "stage": {"enum": ["material", "process"]},
+          "kgCO2e": {"type": "string"},
+          "share": {"type": "string"}
+        }
+      }
+    },
+    "material": {
+      "type": "object",
+      "properties": {
+        "tier": {"type": "string"}, "factorId": {"type": "string"},
+        "kgCO2ePerKg": {"type": "string"}, "inputMassKg": {"type": "string"},
+        "sourceTitle": {"type": "string"}, "sourceUrl": {"type": "string"},
+        "grade": {"type": "string"},
+        "heatnumber": {"type": "object"}
+      }
+    },
+    "varianceShares": {"type": "object", "additionalProperties": {"type": "number"}},
+    "warnings": {"type": "array", "items": {"type": "string"}},
+    "gaps": {"type": "array", "items": {"type": "string"}},
+    "tool": {"type": "string"}
+  }
+}

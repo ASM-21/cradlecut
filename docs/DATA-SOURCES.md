@@ -35,6 +35,22 @@ TRACI 2.1); the difference is small next to the ranges.
 
 Ingot only: extrusion or rolling to bar or plate adds to both.
 
+## Stainless steel
+
+| Factor id | kg CO2e/kg | Source | Where | Verified |
+|---|---:|---|---|---|
+| stainless/scrap/85pct | 1.95 | world stainless association, Stainless Steel CO2 Emission Report, September 2024, production year 2022 | Table 2 p. 9 | index |
+| stainless/scrap/75pct | 2.45 | same | Table 2 p. 9 | index |
+| stainless/scrap/50pct | 3.70 | same | Table 2 p. 9 | index |
+| stainless/scrap/30pct | 6.80 | same | Table 2 p. 9 | index |
+
+Each total is scope 1 (0.41) plus scope 2 (0.39) plus scope 3 for that scrap share (1.15,
+1.65, 2.90, 6.00); the report gives the scope 1 and 2 averages on p. 7. Scope 3 is mostly
+ferroalloys (FeNi, FeCr, FeMo), which is why the scrap share of the melt moves the total so
+much. The report calls the figures cradle to gate and labels them CO2; it names no GWP set
+and gives no split by grade family or product form. Read on 2026-12-15 through two text
+extractions of the published PDF, which agreed; see DATA-GAPS.
+
 ## Grid
 
 - eGRID2023 rev2 (default): EPA eGRID2023 Summary Tables rev2, Table 1, subregion output

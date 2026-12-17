@@ -29,7 +29,8 @@ cradlecut --pack acme.yaml estimate part.yaml
 export CRADLECUT_PACKS=/path/acme.yaml:/path/machines.yaml   # or set it once
 ```
 
-A pack can also hold `mills:` (name pattern to route), `machines:` (power profiles) or
+For a stainless mill EPD use `material: stainless`; a `mill_match` hit then beats the
+scrap-share figures. A pack can also hold `mills:` (name pattern to route), `machines:` (power profiles) or
 `regions:` (a grid table in the eGRID shape).
 
 ## 2. A Python plugin
