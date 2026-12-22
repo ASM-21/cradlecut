@@ -88,8 +88,12 @@ def from_pact(doc: dict) -> dict:
     d = _ext(doc)
     f = d["factor"]
     tier = str(f.get("tier", "flagged_default"))
+    # heatnumber 0.2.x (its D-58) says whether the heat is stainless. Older files do not, and
+    # their factor is always a carbon-steel one, which materials.choose sets aside for a
+    # stainless grade.
+    stainless = d.get("steelFamily") == "stainless"
     block = {
-        "material": "steel",
+        "material": "stainless" if stainless else "steel",
         "kg_co2e_per_kg": float(f["kgCO2ePerKg"]),
         "range": TIER_RANGE.get(tier, TIER_RANGE["flagged_default"]),
         "tier": f"heatnumber:{tier}",
@@ -100,8 +104,17 @@ def from_pact(doc: dict) -> dict:
                         "quality_flag": d.get("qualityFlag"),
                         "provisional": d.get("provisional"),
                         "certificate": d.get("certificate", {}),
-                        "melt_country": doc.get("pcf", {}).get("geographyCountry")},
+                        "melt_country": doc.get("pcf", {}).get("geographyCountry"),
+                        "steel_family": d.get("steelFamily"),
+                        "steel_family_reason": d.get("steelFamilyReason")},
     }
+    if stainless and tier == "flagged_default":
+        # heatnumber's stainless proxy is the largest US stainless product average; with no
+        # better rung known, cradlecut's world stainless figure and its full scrap-share range
+        # say more, so drop the proxy and let the stainless ladder pick.
+        block["_heatnumber"]["dropped_default_kg_co2e_per_kg"] = block.pop("kg_co2e_per_kg")
+        for k in ("range", "tier", "source", "source_url"):
+            block.pop(k, None)
     m = re.search(r"grade (.+?), heat ", str(doc.get("productDescription", "")))
     if m and m.group(1) != "unknown":
         block["grade"] = m.group(1)

@@ -114,3 +114,47 @@ def test_cli_from_heatnumber_out_dir(tmp_path):
                           str(FIX / "heatnumber_job"), "--out", str(tmp_path / "x.yaml")],
                          capture_output=True, text=True)
     assert res.returncode != 0 and "--out-dir" in res.stderr
+
+
+def _stainless_pact(tier, kg):
+    import json
+    doc = json.loads((FIX / "pact-PO1-1.json").read_text(encoding="utf-8"))
+    d = doc["extensions"][0]["data"]
+    d["factor"].update(tier=tier, kgCO2ePerKg=str(kg), id=f"usitc5584_stainless_x_{tier}")
+    d["steelFamily"] = "stainless"
+    d["steelFamilyReason"] = "chromium 16.85 wt% on the certificate is at least 10.5"
+    doc["productDescription"] = "Stainless steel input for part BRK-100: grade 316L, heat H1"
+    return doc
+
+
+def test_heatnumber_stainless_average_is_kept(reg):
+    got = heatnumber.from_pact(_stainless_pact("usitc_average", 2.31))
+    m = got["material"]
+    assert m["material"] == "stainless" and m["kg_co2e_per_kg"] == 2.31
+    assert m["_heatnumber"]["steel_family"] == "stainless"
+    r = estimate({"material": m, "grid": {"region": "RFCE"},
+                  "process": [{"model": "metered", "kwh": 0.3}]}, reg, samples=300)
+    c = r.contributions[0]
+    assert c.inputs["kg_co2e_per_kg"].mode == pytest.approx(2.31)
+    assert c.provenance["tier"] == "heatnumber:usitc_average"
+    assert not any("set aside" in w for w in r.warnings)
+
+
+def test_heatnumber_stainless_proxy_gives_way_to_the_stainless_ladder(reg):
+    got = heatnumber.from_pact(_stainless_pact("flagged_default", 4.55))
+    m = got["material"]
+    assert m["material"] == "stainless" and "kg_co2e_per_kg" not in m
+    assert m["_heatnumber"]["dropped_default_kg_co2e_per_kg"] == 4.55
+    r = estimate({"material": m, "grid": {"region": "RFCE"},
+                  "process": [{"model": "metered", "kwh": 0.3}]}, reg, samples=300)
+    assert r.contributions[0].inputs["kg_co2e_per_kg"].mode == pytest.approx(3.70)
+
+
+def test_old_heatnumber_file_with_stainless_grade_is_still_set_aside(reg):
+    got = heatnumber.from_pact(_stainless_pact("usitc_average", 1.43))
+    m = got["material"]
+    del m["_heatnumber"]["steel_family"]
+    m["material"] = "steel"  # what a file without steelFamily produces
+    r = estimate({"material": m, "grid": {"region": "RFCE"},
+                  "process": [{"model": "metered", "kwh": 0.3}]}, reg, samples=300)
+    assert r.contributions[0].inputs["kg_co2e_per_kg"].mode == pytest.approx(3.70)
