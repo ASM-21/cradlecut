@@ -130,7 +130,8 @@ def fit_runs(path: str | Path) -> dict:
     kwh (or wh). One row per metered run or per program.
     """
     xs, ys = [], []
-    with open(path, newline="") as fh:
+    # utf-8-sig: Excel's "CSV UTF-8" puts a byte-order mark before the first column name.
+    with open(path, newline="", encoding="utf-8-sig") as fh:
         for row in csv.DictReader(r for r in fh if not r.startswith("#")):
             t = float(row["cycle_time_min"]) / 60
             if row.get("removed_volume_cm3"):

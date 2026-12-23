@@ -20,6 +20,12 @@
   source and was read as its citation, so a constant rate never warned that it had none.
 - New CSV columns `order_kg_co2e` and `flagged_default` (appended at the end).
 - Material names accept aliases: stainless steel, carbon steel, alloy steel, aluminium.
+- Hourly grid schedules that cross midnight, such as a third shift `hours: [22, 6]`, now select
+  22:00 to 05:59. Before, they selected no hours and the estimate stopped with an error. Hours
+  outside 0 to 24 are refused with a clear message.
+- `cradlecut fit` and hourly grid files read a CSV saved by Excel as "CSV UTF-8". Before, the
+  byte-order mark Excel writes made the first column name unreadable and both stopped with an
+  error. They are also read as UTF-8 on Windows, not the system code page.
 
 ## 0.1.0 (2026-12-08)
 

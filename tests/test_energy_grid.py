@@ -79,7 +79,29 @@ def test_hourly_schedule(reg):
     assert r_all.mode == pytest.approx(0.54)
 
 
+def test_hourly_schedule_overnight_shift_wraps_midnight(reg):
+    # A third shift written as [22, 6] runs 22:00 to 05:59. Only the 02:00 row (0.30) is in it.
+    path = str(FIX / "hourly_small.csv")
+    r, prov, _ = Hourly().factor({"path": path, "schedule": {"hours": [22, 6]}}, reg)
+    assert prov["hours_used"] == 1 and r.mode == pytest.approx(0.30)
+    with pytest.raises(ValueError, match="between 0 and 24"):
+        Hourly().factor({"path": path, "schedule": {"hours": [22, 30]}}, reg)
+
+
 def test_hourly_builtin_oge(reg):
     r, prov, _ = Hourly().factor({"path": "builtin:oge_miso_2024-07.csv"}, reg)
     assert prov["hours_used"] == 744
     assert "adjusted" in prov["column"]
+
+
+def test_csv_saved_by_excel_with_byte_order_mark(tmp_path, reg):
+    # Excel's "CSV UTF-8 (Comma delimited)" starts the file with a byte-order mark. Before, the
+    # first column name came through as "\ufeffcycle_time_min" and both readers failed.
+    bom = b"\xef\xbb\xbf"
+    runs = tmp_path / "runs.csv"
+    runs.write_bytes(bom + (ROOT / "examples" / "runs.csv").read_bytes())
+    assert fit_runs(runs)["runs"] == fit_runs(ROOT / "examples" / "runs.csv")["runs"]
+    hourly = tmp_path / "hourly.csv"
+    hourly.write_bytes(bom + (FIX / "hourly_small.csv").read_bytes())
+    r, _, _ = Hourly().factor({"path": str(hourly)}, reg)
+    assert r.mode == pytest.approx(0.54)
