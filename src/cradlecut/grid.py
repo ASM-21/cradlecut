@@ -67,9 +67,9 @@ class Egrid:
 def _rows(path: str | Path):
     p = str(path)
     if p.startswith("builtin:"):
-        text = (resources.files("cradlecut") / "data" / "grid" / p[8:]).read_text()
+        text = (resources.files("cradlecut") / "data" / "grid" / p[8:]).read_text(encoding="utf-8")
     else:
-        text = Path(p).read_text()
+        text = Path(p).read_text(encoding="utf-8-sig")  # Excel CSV UTF-8 adds a byte-order mark
     return list(csv.DictReader(line for line in text.splitlines() if not line.startswith("#")))
 
 

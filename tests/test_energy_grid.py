@@ -92,3 +92,16 @@ def test_hourly_builtin_oge(reg):
     r, prov, _ = Hourly().factor({"path": "builtin:oge_miso_2024-07.csv"}, reg)
     assert prov["hours_used"] == 744
     assert "adjusted" in prov["column"]
+
+
+def test_csv_saved_by_excel_with_byte_order_mark(tmp_path, reg):
+    # Excel's "CSV UTF-8 (Comma delimited)" starts the file with a byte-order mark. Before, the
+    # first column name came through as "\ufeffcycle_time_min" and both readers failed.
+    bom = b"\xef\xbb\xbf"
+    runs = tmp_path / "runs.csv"
+    runs.write_bytes(bom + (ROOT / "examples" / "runs.csv").read_bytes())
+    assert fit_runs(runs)["runs"] == fit_runs(ROOT / "examples" / "runs.csv")["runs"]
+    hourly = tmp_path / "hourly.csv"
+    hourly.write_bytes(bom + (FIX / "hourly_small.csv").read_bytes())
+    r, _, _ = Hourly().factor({"path": str(hourly)}, reg)
+    assert r.mode == pytest.approx(0.54)
