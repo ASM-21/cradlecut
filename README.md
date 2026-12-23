@@ -54,7 +54,8 @@ r.kg_co2e, r.p5, r.p95, r.variance_shares
   flagged conservative default. The result names the rung it used and why. Steel, stainless
   and aluminum. Stainless uses the world stainless association figures by scrap share, and a
   steel part whose grade reads as stainless (304, 316L, 17-4 PH, 2205 ...) is moved to them
-  so a carbon-steel factor never prices a stainless part.
+  so a carbon-steel factor never prices a stainless part. A heatnumber file that marks the
+  heat stainless keeps heatnumber's stainless EPD or US stainless average.
 - **Machine energy, four tiers.** Metered kWh; power x time; idle + cutting (E = P0 t + k V)
   fitted to your own runs with `cradlecut fit`; nameplate x utilization as a last resort.
 - **Grid carbon.** eGRID2023 subregion rates (rev2, rev1 kept), non-baseload as an upper

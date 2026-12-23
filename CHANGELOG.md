@@ -16,6 +16,11 @@
   `<part>.pact.json` and `.pact-draft.json`) and packets with several PO lines, one part file
   each (`--out-dir`). Carries the grade, and warns on values awaiting review, provisional
   certificates and draft PACT files.
+- heatnumber stainless factors: a heatnumber PACT file that says `steelFamily: stainless`
+  (heatnumber D-58) is read as stainless, and its factor is kept when it is a mill EPD or the
+  USITC US stainless average for the form. heatnumber's flagged stainless proxy is dropped in
+  favour of the world stainless figure and its full scrap-share range. Files without
+  `steelFamily` behave as before.
 - Constant grid rates are cited with `source_title`. Before, `source` both picked the grid
   source and was read as its citation, so a constant rate never warned that it had none.
 - New CSV columns `order_kg_co2e` and `flagged_default` (appended at the end).
