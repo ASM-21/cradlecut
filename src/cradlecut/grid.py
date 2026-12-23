@@ -103,7 +103,11 @@ class Hourly:
         tcol = spec.get("time_column") or next(
             c for c in ("datetime_local", "datetime", "timestamp", "datetime_utc") if c in cols)
         sched = spec.get("schedule", {})
-        h0, h1 = sched.get("hours", [0, 24])
+        h0, h1 = (int(h) for h in sched.get("hours", [0, 24]))
+        if not (0 <= h0 <= 24 and 0 <= h1 <= 24):
+            raise ValueError(f"schedule hours {[h0, h1]} must be between 0 and 24")
+        # A shift that runs past midnight, such as [22, 6], wraps: 22:00 to 05:59.
+        wraps = h0 > h1
         weekdays = sched.get("weekdays_only", False)
         start = sched.get("start")
         end = sched.get("end")
@@ -117,7 +121,8 @@ class Hourly:
                 continue
             if weekdays and ts.weekday() >= 5:
                 continue
-            if not h0 <= ts.hour < h1:
+            in_shift = (ts.hour >= h0 or ts.hour < h1) if wraps else h0 <= ts.hour < h1
+            if not in_shift:
                 continue
             vals.append(float(r[col]) * k)
         if not vals:

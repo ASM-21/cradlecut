@@ -79,6 +79,15 @@ def test_hourly_schedule(reg):
     assert r_all.mode == pytest.approx(0.54)
 
 
+def test_hourly_schedule_overnight_shift_wraps_midnight(reg):
+    # A third shift written as [22, 6] runs 22:00 to 05:59. Only the 02:00 row (0.30) is in it.
+    path = str(FIX / "hourly_small.csv")
+    r, prov, _ = Hourly().factor({"path": path, "schedule": {"hours": [22, 6]}}, reg)
+    assert prov["hours_used"] == 1 and r.mode == pytest.approx(0.30)
+    with pytest.raises(ValueError, match="between 0 and 24"):
+        Hourly().factor({"path": path, "schedule": {"hours": [22, 30]}}, reg)
+
+
 def test_hourly_builtin_oge(reg):
     r, prov, _ = Hourly().factor({"path": "builtin:oge_miso_2024-07.csv"}, reg)
     assert prov["hours_used"] == 744

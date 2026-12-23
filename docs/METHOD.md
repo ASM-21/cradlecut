@@ -56,7 +56,8 @@ cut, so it is fitted to your runs (least squares through the origin, two paramet
 
 - egrid: annual subregion rate, +/-15% assumed for the gap between an annual average and the
   hours you run. The non-baseload rate is reported as an upper-bound sensitivity.
-- hourly: mean of the hourly rates inside the schedule; the range is the P5 to P95 of those
+- hourly: mean of the hourly rates inside the schedule (`hours: [7, 15]` is 07:00 to 14:59 on each
+  row's own clock; a shift past midnight such as `[22, 6]` wraps); the range is the P5 to P95 of those
   hours (reported), since the hour a given part runs is not known.
 - constant: your number, +/-10% unless you give a range. Cite it with `source_title`
   (`source` selects the grid source, so it cannot carry the citation).
